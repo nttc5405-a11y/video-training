@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1240" viewBox="0 0 1800 1240"><title>吉坑隧道事故現場關係示意圖</title><rect width="100%" height="100%" fill="#f4f7fa"/>
+<text x="70" y="35" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="48" font-weight="700" fill="#173047">吉坑隧道｜事故現場關係示意</text>
+<text x="72" y="105" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="27" font-weight="400" fill="#53697a">2026 年 12 月 5 日｜資料分級重建，非勘驗圖、非比例圖</text>
+<rect x="70" y="164" width="1660" height="76" rx="12" fill="#fff1d9" stroke="none" stroke-width="2"/>
+<text x="95" y="183" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="28" font-weight="700" fill="#b76612">實線：已公布事實　　橘色虛線：配置概念或初步報導　　未繪製實際煙流方向</text>
+<text x="90" y="264" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="28" font-weight="700" fill="#173047">北側：福鼎／洋中方向</text>
+<text x="1240" y="264" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="28" font-weight="700" fill="#173047">南側：往霞浦方向</text>
+<text x="90" y="309" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="28" font-weight="700" fill="#173047">事故洞 A 道｜正常交通：福鼎 → 霞浦；事故里程 K1874+400</text>
+<rect x="90" y="360" width="1620" height="144" rx="10" fill="#e4ebf1" stroke="#93a5b3" stroke-width="2"/>
+<polyline points="100,432 1700,432" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="11 9"/>
+<polyline points="1450,470 1640,470" fill="none" stroke="#176fa0" stroke-width="5"/>
+<polygon points="1640,470 1622.4483487621926,479.5885107720841 1622.4483487621926,460.4114892279159" fill="#176fa0"/>
+<rect x="160" y="390" width="75" height="36" rx="7" fill="#176fa0" stroke="none" stroke-width="2"/>
+<rect x="170" y="397" width="15" height="22" rx="3" fill="#cfe5ed" stroke="none" stroke-width="2"/>
+<rect x="211" y="397" width="13" height="22" rx="3" fill="#cfe5ed" stroke="none" stroke-width="2"/>
+<rect x="290" y="390" width="75" height="36" rx="7" fill="#176fa0" stroke="none" stroke-width="2"/>
+<rect x="300" y="397" width="15" height="22" rx="3" fill="#cfe5ed" stroke="none" stroke-width="2"/>
+<rect x="341" y="397" width="13" height="22" rx="3" fill="#cfe5ed" stroke="none" stroke-width="2"/>
+<rect x="420" y="390" width="75" height="36" rx="7" fill="#176fa0" stroke="none" stroke-width="2"/>
+<rect x="430" y="397" width="15" height="22" rx="3" fill="#cfe5ed" stroke="none" stroke-width="2"/>
+<rect x="471" y="397" width="13" height="22" rx="3" fill="#cfe5ed" stroke="none" stroke-width="2"/>
+<rect x="570" y="390" width="230" height="48" rx="7" fill="#866397" stroke="none" stroke-width="2"/>
+<rect x="580" y="397" width="15" height="34" rx="3" fill="#cfe5ed" stroke="none" stroke-width="2"/>
+<rect x="776" y="397" width="13" height="34" rx="3" fill="#cfe5ed" stroke="none" stroke-width="2"/>
+<text x="565" y="447" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="23" font-weight="400" fill="#173047">大客車（相對位置示意）</text>
+<rect x="1000" y="386" width="190" height="52" rx="7" fill="#b83332" stroke="none" stroke-width="2"/>
+<rect x="1010" y="393" width="15" height="38" rx="3" fill="#cfe5ed" stroke="none" stroke-width="2"/>
+<rect x="1166" y="393" width="13" height="38" rx="3" fill="#cfe5ed" stroke="none" stroke-width="2"/>
+<text x="965" y="447" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="25" font-weight="700" fill="#b83332">起火半掛車</text>
+<text x="1240" y="390" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="23" font-weight="400" fill="#53697a">濃煙擴散邊界未明</text>
+<text x="105" y="531" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="27" font-weight="400" fill="#173047">車輛受阻：官方通報共 58 輛；車距、車道及各車停止點尚未公開。</text>
+<text x="90" y="609" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="28" font-weight="700" fill="#173047">對向洞 B 道｜正常交通：霞浦 → 福鼎；事故時的控煙與進入條件仍待查</text>
+<rect x="90" y="660" width="1620" height="144" rx="10" fill="#e4ebf1" stroke="#93a5b3" stroke-width="2"/>
+<polyline points="100,732 1700,732" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="11 9"/>
+<polyline points="1640,770 1450,770" fill="none" stroke="#176fa0" stroke-width="5"/>
+<polygon points="1450,770 1467.5516512378074,760.4114892279159 1467.5516512378074,779.5885107720841" fill="#176fa0"/>
+<polyline points="1300,505 1300,660" fill="none" stroke="#b76612" stroke-width="10" stroke-dasharray="11 9"/>
+<polyline points="1600,505 1600,660" fill="none" stroke="#b76612" stroke-width="10" stroke-dasharray="11 9"/>
+<text x="550" y="583" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="26" font-weight="700" fill="#b76612">橫通道僅示意；數量、間距及事故時門況未核實</text>
+<rect x="70" y="850" width="800" height="235" rx="14" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="95" y="872" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="32" font-weight="700" fill="#173047">已公布的救援</text>
+<text x="95" y="925" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="28" font-weight="400" fill="#173047">7 個消防站、74 名人員、14 輛消防車</text>
+<text x="95" y="975" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="26" font-weight="400" fill="#173047">交通封閉分流、搜救、滅火、傷患救治</text>
+<text x="95" y="1025" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="26" font-weight="400" fill="#173047">05：25 明火撲滅；12：36 恢復單道通行</text>
+<rect x="900" y="850" width="830" height="235" rx="14" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="925" y="872" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="32" font-weight="700" fill="#173047">仍待官方紀錄釐清</text>
+<text x="925" y="925" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="27" font-weight="400" fill="#173047">入洞方向／橫坑運用／風機及廣播時間</text>
+<text x="925" y="975" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="27" font-weight="400" fill="#173047">水線、供水、搜索路徑及各階段煙流</text>
+<text x="925" y="1025" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="26" font-weight="400" fill="#b76612">未以一般戰術補畫成「當晚實際部署」。</text>
+<text x="75" y="1114" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="23" font-weight="400" fill="#53697a">資料：寧德市應急處置指揮部通報（新華網，2026-12-05）；影片與媒體報導。</text>
+<text x="75" y="1158" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="24" font-weight="400" fill="#53697a">長度約 2.4 公里；對向洞精確長度有不同報導，暫不採用到公尺的數值。</text>
+</svg>
