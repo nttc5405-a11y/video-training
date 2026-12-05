@@ -1,60 +1,81 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1530" viewBox="0 0 1800 1530"><title>吉坑與草埔森永隧道比較及應變概念圖</title><rect width="100%" height="100%" fill="#f4f7fa"/>
-<text x="70" y="35" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="46" font-weight="700" fill="#173047">吉坑 × 草埔森永｜配置與應變對照</text>
-<text x="72" y="102" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="27" font-weight="400" fill="#53697a">上方長度條使用同一比例；下方為草埔森永假設情境，非實際火災紀錄。</text>
-<rect x="70" y="164" width="1660" height="290" rx="14" fill="#ffffff" stroke="none" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1660" viewBox="0 0 1800 1660"><title>草埔森永結構與吉坑對照，依民國108年配置圖核對</title><rect width="1800" height="1660" fill="#f4f7fa"/>
+<text x="70" y="35" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="46" font-weight="700" fill="#173047">吉坑 × 草埔森永｜結構與應變對照</text>
+<text x="72" y="104" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="26" font-weight="400" fill="#53697a">新增依據：臺東消防大補帖所載「草埔隧道救災資源配置圖」108.12.26 ver1.45</text>
+<rect x="70" y="163" width="1660" height="280" rx="8" fill="#ffffff" stroke="none" stroke-width="2"/>
 <text x="95" y="185" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="30" font-weight="700" fill="#173047">兩者皆為雙孔單向、每孔雙車道；草埔森永約為吉坑的 1.9 倍長</text>
-<text x="100" y="258" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="27" font-weight="400" fill="#173047">吉坑事故洞</text>
-<rect x="390" y="258" width="624" height="42" rx="5" fill="#b76612" stroke="none" stroke-width="2"/>
-<text x="1040" y="256" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="27" font-weight="700" fill="#b76612">約 2.4 公里</text>
-<text x="100" y="326" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="27" font-weight="400" fill="#173047">草埔森永</text>
-<rect x="390" y="326" width="1200" height="42" rx="5" fill="#087f6e" stroke="none" stroke-width="2"/>
-<text x="390" y="388" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="26" font-weight="700" fill="#087f6e">北上線 4,602.5 公尺；南下線 4,617.5 公尺（公開工程設計值）</text>
-<text x="80" y="488" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="29" font-weight="700" fill="#173047">草埔森永：假設南下線貨車火災，且對向洞已封閉並確認可作救援通路</text>
-<text x="90" y="543" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="27" font-weight="700" fill="#173047">北口／臺東側</text>
-<text x="1430" y="543" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="27" font-weight="700" fill="#173047">南口／屏東側</text>
+<text x="100" y="252" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="27" font-weight="400" fill="#173047">吉坑事故洞</text>
+<rect x="390" y="252" width="624" height="42" rx="8" fill="#b76612" stroke="none" stroke-width="2"/>
+<text x="1040" y="250" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="27" font-weight="700" fill="#b76612">約 2.4 公里</text>
+<text x="100" y="320" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="27" font-weight="400" fill="#173047">草埔森永</text>
+<rect x="390" y="320" width="1200" height="42" rx="8" fill="#087f6e" stroke="none" stroke-width="2"/>
+<text x="390" y="383" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="26" font-weight="700" fill="#087f6e">北上線 4,602.5 公尺；南下線 4,617.5 公尺（公開工程設計值）</text>
+<text x="75" y="476" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="28" font-weight="700" fill="#173047">結構順序依來源圖核對；假設火點、煙流與研討路徑均非事故或現行部署紀錄。</text>
+<text x="90" y="535" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="27" font-weight="700" fill="#173047">北口／臺東側</text>
+<text x="1395" y="535" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="27" font-weight="700" fill="#173047">南口／屏東側</text>
+<text x="90" y="579" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="26" font-weight="400" fill="#173047">北上線 ← 往臺東（下圖上方）</text>
 <rect x="90" y="630" width="1620" height="135" rx="8" fill="#e4ebf1" stroke="#93a5b3" stroke-width="2"/>
 <rect x="90" y="915" width="1620" height="135" rx="8" fill="#e4ebf1" stroke="#93a5b3" stroke-width="2"/>
 <polyline points="100,697 1700,697" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="11 9"/>
 <polyline points="100,982 1700,982" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="11 9"/>
-<text x="100" y="591" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="26" font-weight="400" fill="#173047">南下線 →（北往南為上坡，縱坡約 2%）</text>
-<text x="100" y="1065" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="26" font-weight="400" fill="#173047">北上線 ←（事故應變時須先管制、淨空，並確認煙氣未侵入）</text>
-<rect x="160" y="765" width="24" height="150" rx="4" fill="#c8e4df" stroke="#087f6e" stroke-width="2"/>
-<rect x="280" y="765" width="24" height="150" rx="4" fill="#c8e4df" stroke="#087f6e" stroke-width="2"/>
-<rect x="400" y="765" width="24" height="150" rx="4" fill="#c8e4df" stroke="#087f6e" stroke-width="2"/>
-<rect x="520" y="765" width="24" height="150" rx="4" fill="#c8e4df" stroke="#087f6e" stroke-width="2"/>
-<rect x="640" y="765" width="24" height="150" rx="4" fill="#c8e4df" stroke="#087f6e" stroke-width="2"/>
-<rect x="760" y="765" width="24" height="150" rx="4" fill="#c8e4df" stroke="#087f6e" stroke-width="2"/>
-<rect x="880" y="765" width="24" height="150" rx="4" fill="#c8e4df" stroke="#087f6e" stroke-width="2"/>
-<rect x="1000" y="765" width="24" height="150" rx="4" fill="#c8e4df" stroke="#087f6e" stroke-width="2"/>
-<rect x="1120" y="765" width="24" height="150" rx="4" fill="#c8e4df" stroke="#087f6e" stroke-width="2"/>
-<rect x="1240" y="765" width="24" height="150" rx="4" fill="#c8e4df" stroke="#087f6e" stroke-width="2"/>
-<rect x="1360" y="765" width="24" height="150" rx="4" fill="#c8e4df" stroke="#087f6e" stroke-width="2"/>
-<rect x="1480" y="765" width="24" height="150" rx="4" fill="#c8e4df" stroke="#087f6e" stroke-width="2"/>
-<rect x="1600" y="765" width="24" height="150" rx="4" fill="#c8e4df" stroke="#087f6e" stroke-width="2"/>
-<text x="110" y="803" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="25" font-weight="700" fill="#087f6e">13 處橫坑</text>
-<text x="110" y="843" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="24" font-weight="400" fill="#087f6e">10 人行＋3 車行</text>
-<rect x="1040" y="644" width="180" height="48" rx="7" fill="#b83332" stroke="none" stroke-width="2"/>
-<text x="1235" y="647" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="25" font-weight="700" fill="#b83332">假設火點</text>
-<rect x="720" y="650" width="200" height="45" rx="7" fill="#866397" stroke="none" stroke-width="2"/>
-<rect x="730" y="657" width="15" height="31" rx="3" fill="#cfe5ed" stroke="none" stroke-width="2"/>
-<rect x="896" y="657" width="13" height="31" rx="3" fill="#cfe5ed" stroke="none" stroke-width="2"/>
-<polyline points="805,715 805,785 892,785 892,951" fill="none" stroke="#087f6e" stroke-width="6" stroke-dasharray="11 9"/>
-<polygon points="892,951 882.4114892279159,933.4483487621925 901.5885107720841,933.4483487621925" fill="#087f6e"/>
-<text x="480" y="866" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="24" font-weight="700" fill="#087f6e">疏散示意：就近可用橫坑</text>
-<polyline points="1450,1015 1012,1015 1012,742 1075,742" fill="none" stroke="#176fa0" stroke-width="6" stroke-dasharray="11 9"/>
-<polygon points="1075,742 1057.4483487621926,751.5885107720841 1057.4483487621926,732.4114892279159" fill="#176fa0"/>
-<text x="1120" y="863" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="24" font-weight="700" fill="#176fa0">救援示意：選擇已確認安全的通路</text>
-<polyline points="750,611 1360,611" fill="none" stroke="#53697a" stroke-width="13"/>
-<polyline points="1110,642 1110,610" fill="none" stroke="#b76612" stroke-width="5" stroke-dasharray="11 9"/>
-<polygon points="1110,610 1119.588510772084,627.5516512378075 1100.411489227916,627.5516512378075" fill="#b76612"/>
-<polyline points="1110,610 1170,610 1170,575" fill="none" stroke="#b76612" stroke-width="5" stroke-dasharray="11 9"/>
-<polygon points="1170,575 1179.588510772084,592.5516512378075 1160.411489227916,592.5516512378075" fill="#b76612"/>
-<text x="810" y="550" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="23" font-weight="400" fill="#b76612">點排／通風豎井系統概念</text>
-<rect x="70" y="1140" width="1660" height="236" rx="14" fill="#ffffff" stroke="none" stroke-width="2"/>
-<text x="95" y="1160" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="32" font-weight="700" fill="#173047">重點是讓設備、疏散與救援同步配合</text>
-<text x="95" y="1215" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="26" font-weight="400" fill="#173047">控煙：點排＋縱流，依火點區段與風向執行；豎井深約 112 公尺，非人員逃生出口。</text>
-<text x="95" y="1263" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="26" font-weight="400" fill="#173047">抑制：依程序啟動對應水霧分區；不能據此認定已滅火或可以解除呼吸防護。</text>
-<text x="95" y="1311" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="25" font-weight="400" fill="#173047">橫坑：公開工程間距約 350 公尺；示意中的位置、門號、風管與火點均未按實際里程排列。</text>
-<text x="75" y="1407" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="23" font-weight="400" fill="#53697a">資料：台灣世曦《中華技術》No.105，PDF 第 6、11 頁；《技師期刊》90，PDF 第 27、28 頁。</text>
-<text x="75" y="1451" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="24" font-weight="400" fill="#53697a">虛線箭頭是條件成立後的研討路徑；實際部署須由指揮官與安朔交控中心確認煙流及設施狀態。</text>
+<rect x="160" y="765" width="36" height="150" rx="8" fill="#c8e4df" stroke="#087f6e" stroke-width="2"/>
+<text x="158" y="801" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="23" font-weight="700" fill="#087f6e">1</text>
+<text x="150" y="844" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="21" font-weight="400" fill="#087f6e">人</text>
+<rect x="280" y="765" width="36" height="150" rx="8" fill="#c8e4df" stroke="#087f6e" stroke-width="2"/>
+<text x="278" y="801" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="23" font-weight="700" fill="#087f6e">2</text>
+<text x="270" y="844" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="21" font-weight="400" fill="#087f6e">人</text>
+<rect x="400" y="765" width="36" height="150" rx="8" fill="#efcfcd" stroke="#b83332" stroke-width="2"/>
+<text x="398" y="801" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="23" font-weight="700" fill="#b83332">3</text>
+<text x="390" y="844" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="21" font-weight="400" fill="#b83332">車</text>
+<rect x="520" y="765" width="36" height="150" rx="8" fill="#c8e4df" stroke="#087f6e" stroke-width="2"/>
+<text x="518" y="801" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="23" font-weight="700" fill="#087f6e">4</text>
+<text x="510" y="844" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="21" font-weight="400" fill="#087f6e">人</text>
+<rect x="640" y="765" width="36" height="150" rx="8" fill="#c8e4df" stroke="#087f6e" stroke-width="2"/>
+<text x="638" y="801" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="23" font-weight="700" fill="#087f6e">5</text>
+<text x="630" y="844" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="21" font-weight="400" fill="#087f6e">人</text>
+<rect x="760" y="765" width="36" height="150" rx="8" fill="#c8e4df" stroke="#087f6e" stroke-width="2"/>
+<text x="758" y="801" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="23" font-weight="700" fill="#087f6e">6</text>
+<text x="750" y="844" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="21" font-weight="400" fill="#087f6e">人</text>
+<rect x="880" y="765" width="36" height="150" rx="8" fill="#efcfcd" stroke="#b83332" stroke-width="2"/>
+<text x="878" y="801" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="23" font-weight="700" fill="#b83332">7</text>
+<text x="870" y="844" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="21" font-weight="400" fill="#b83332">車</text>
+<rect x="1000" y="765" width="36" height="150" rx="8" fill="#c8e4df" stroke="#087f6e" stroke-width="2"/>
+<text x="998" y="801" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="23" font-weight="700" fill="#087f6e">8</text>
+<text x="990" y="844" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="21" font-weight="400" fill="#087f6e">人</text>
+<rect x="1120" y="765" width="36" height="150" rx="8" fill="#c8e4df" stroke="#087f6e" stroke-width="2"/>
+<text x="1118" y="801" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="23" font-weight="700" fill="#087f6e">9</text>
+<text x="1110" y="844" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="21" font-weight="400" fill="#087f6e">人</text>
+<rect x="1240" y="765" width="36" height="150" rx="8" fill="#c8e4df" stroke="#087f6e" stroke-width="2"/>
+<text x="1238" y="801" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="23" font-weight="700" fill="#087f6e">10</text>
+<text x="1230" y="844" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="21" font-weight="400" fill="#087f6e">人</text>
+<rect x="1360" y="765" width="36" height="150" rx="8" fill="#efcfcd" stroke="#b83332" stroke-width="2"/>
+<text x="1358" y="801" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="23" font-weight="700" fill="#b83332">11</text>
+<text x="1350" y="844" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="21" font-weight="400" fill="#b83332">車</text>
+<rect x="1480" y="765" width="36" height="150" rx="8" fill="#c8e4df" stroke="#087f6e" stroke-width="2"/>
+<text x="1478" y="801" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="23" font-weight="700" fill="#087f6e">12</text>
+<text x="1470" y="844" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="21" font-weight="400" fill="#087f6e">人</text>
+<rect x="1600" y="765" width="36" height="150" rx="8" fill="#c8e4df" stroke="#087f6e" stroke-width="2"/>
+<text x="1598" y="801" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="23" font-weight="700" fill="#087f6e">13</text>
+<text x="1590" y="844" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="21" font-weight="400" fill="#087f6e">人</text>
+<text x="100" y="1070" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="26" font-weight="400" fill="#173047">南下線 → 往屏東（北往南為上坡，縱坡約 2%）</text>
+<rect x="1040" y="936" width="180" height="45" rx="8" fill="#b83332" stroke="none" stroke-width="2"/>
+<text x="1235" y="939" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="25" font-weight="700" fill="#b83332">假設火點</text>
+<rect x="720" y="936" width="200" height="45" rx="8" fill="#866397" stroke="none" stroke-width="2"/>
+<text x="730" y="987" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="23" font-weight="400" fill="#173047">假設受阻客車</text>
+<polyline points="805,932 805,898 898,898 898,735" fill="none" stroke="#087f6e" stroke-width="6" stroke-dasharray="11 9"/>
+<polygon points="898,735 907.5885107720841,752.5516512378075 888.4114892279159,752.5516512378075" fill="#087f6e"/>
+<polyline points="1450,675 1018,675 1018,1010 1075,1010" fill="none" stroke="#176fa0" stroke-width="6" stroke-dasharray="11 9"/>
+<polygon points="1075,1010 1057.4483487621926,1019.5885107720841 1057.4483487621926,1000.4114892279159" fill="#176fa0"/>
+<text x="340" y="715" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="24" font-weight="700" fill="#087f6e">疏散至經確認可用的對向洞</text>
+<text x="1115" y="715" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="24" font-weight="700" fill="#176fa0">先偵察，再選擇救援通路</text>
+<text x="760" y="581" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="23" font-weight="400" fill="#53697a">綠色虛線：疏散研討　藍色虛線：救援研討</text>
+<text x="1200" y="1090" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="23" font-weight="400" fill="#b76612">水霧／控煙依火點分區</text>
+<rect x="70" y="1150" width="1660" height="335" rx="8" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="95" y="1170" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="32" font-weight="700" fill="#173047">圖面核對與救災原則</text>
+<text x="95" y="1224" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="26" font-weight="400" fill="#173047">結構：13 處橫坑；車行為第 3、7、11 號，其餘 10 處為人行。門號里程詳見教材表。</text>
+<text x="95" y="1272" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="26" font-weight="400" fill="#173047">原則：起火區 I → 下風區 II → 上風區 III；狀況不明先派資深偵察組回報。</text>
+<text x="95" y="1320" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="26" font-weight="400" fill="#173047">條件：下風處同步搜索以火勢已控制、不再擴大為前提；仍須指揮評估及呼吸防護。</text>
+<text x="95" y="1368" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="26" font-weight="400" fill="#173047">限制：對向洞須先封閉、淨空並確認環境；不得把歷史圖上人力與車程直接當成現況。</text>
+<text x="95" y="1416" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="25" font-weight="400" fill="#53697a">圖示僅保留門號順序，未按實際里程比例；虛線為研討路徑，須由交控與指揮官確認。</text>
+<text x="75" y="1520" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="23" font-weight="400" fill="#53697a">來源：sites.google.com/view/ttfd003003/搶救/隧道；原圖為 2019 年版本，查閱日 2026-12-05。</text>
+<text x="75" y="1565" dominant-baseline="text-before-edge" font-family="Microsoft JhengHei,Noto Sans TC,sans-serif" font-size="24" font-weight="400" fill="#53697a">長度、縱坡與機電背景另據《中華技術》No.105 及《技師期刊》90。</text>
 </svg>
