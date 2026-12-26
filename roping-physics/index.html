@@ -1,0 +1,1499 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>繩索技術人員的物理學：RopeLab 手冊中文重點整理｜消防影音圖解教材庫</title>
+<meta name="description" content="RopeLab《Physics for Roping Technicians》中文重點整理：力與向量、器材標示、繩索與繩結、高空橫渡、機械利益、摩擦、三腳架、雙主繩、8 mm 系統與擔架吊掛，附原書頁碼。">
+<link rel="stylesheet" href="../assets/material.css"><link rel="stylesheet" href="./assets/toc.css"><link rel="stylesheet" href="./assets/page.css"></head><body id="top">
+<a class="skip-link" href="#overview">跳至教材內容</a>
+<header><div class="wrap"><div class="eyebrow">消防影音圖解教材庫 ／ 繩索救援基礎原理</div><h1>繩索技術人員的物理學<br>RopeLab 手冊中文重點整理</h1>
+<p>力往哪裡走、會放大多少、摩擦吃掉多少。先看懂受力，再談架設。</p>
+<div class="pills"><span>原書 166 頁</span><span>22 個主題</span><span>25 張自繪示意圖</span><span>38 組表格</span></div>
+<p>來源：Richard Delaney（RopeLab，澳洲），2022 年，<a href="https://www.ropelab.com.au/files/physics.pdf" target="_blank" rel="noopener noreferrer">Physics for Roping Technicians（PDF）</a>。</p>
+<div class="lead">本頁是中文重點整理，不是全文翻譯。文中頁碼為原書頁碼；PDF 頁次＝原書頁碼＋4。</div>
+<a class="home-link" href="../">返回教材首頁</a></div></header>
+<nav aria-label="章節導覽"><div class="reading"><button class="toc-btn" id="toc-btn" aria-expanded="false" aria-controls="toc-panel">☰ 目錄</button><span class="reading-label">目前章節</span><span id="reading-title" class="reading-title">先看結論：六個現場用得到的觀念</span><span id="reading-sub" class="reading-sub"></span><span id="reading-count" class="reading-count">01／22</span><button class="toc-step" id="toc-prev" aria-label="上一章">‹</button><button class="toc-step" id="toc-next" aria-label="下一章">›</button></div><div class="navinner" id="toc-panel"><a href="#overview"><span class="tn">01</span>先看結論：六個現場用得到的觀念</a><a href="#forces"><span class="tn">02</span>質量、力、向量與墜落係數</a><a href="#ratings"><span class="tn">03</span>器材標示與安全係數</a><a href="#carabiners"><span class="tn">04</span>鉤環：形狀、受力方向與閘門</a><a href="#ropes"><span class="tn">05</span>繩索材料、邊緣保護與扁帶</a><a href="#knots"><span class="tn">06</span>繩結的分類、整理與強度</a><a href="#inspection"><span class="tn">07</span>裝備檢查與紀錄</a><a href="#highlines"><span class="tn">08</span>高空橫渡繩索系統的受力</a><a href="#skate-block"><span class="tn">09</span>滑移繩系統（skate block）</a><a href="#mechanical-advantage"><span class="tn">10</span>機械利益與 T 法</a><a href="#friction"><span class="tn">11</span>摩擦、絞盤效應與滑輪效率</a><a href="#torque"><span class="tn">12</span>拉力、壓力與力矩</a><a href="#tripods"><span class="tn">13</span>三腳架：合力落在哪裡才穩</a><a href="#gin-poles"><span class="tn">14</span>單桿架（gin pole）與拉索</a><a href="#load-cells"><span class="tn">15</span>荷重計怎麼選、怎麼讀</a><a href="#redundancy"><span class="tn">16</span>冗餘：多少備援才適當</a><a href="#dual-main"><span class="tn">17</span>雙主繩救援系統</a><a href="#rope-8mm"><span class="tn">18</span>8 mm 繩索系統與測試</a><a href="#winches"><span class="tn">19</span>動力絞盤機</a><a href="#litter"><span class="tn">20</span>附錄 B：救援負載與擔架吊掛</a><a href="#math"><span class="tn">21</span>附錄 A：需要的數學工具</a><a href="#notes"><span class="tn">22</span>原書數字疑點與使用界線</a></div></nav>
+<main><section id="overview" data-title="先看結論：六個現場用得到的觀念">
+<h2>先看結論：六個現場用得到的觀念</h2>
+<p class="lead">整本書反覆在問同一件事：這個點實際承受多少力、往哪個方向？方向和角度一變，數字可能差好幾倍。</p>
+<div class="takeaways">
+<article><h3>力不能直接相加</h3><p>100 kg 掛在兩個固定點之間，原書例子兩邊各約受 85 kg 與 43 kg，加起來超過 100 kg。（p.11）</p></article>
+<article><h3>繩越平，受力越大</h3><p>負載在正中央：下垂 10% 時每端約 2.55 倍負載；下垂 5% 時約 5 倍。（p.59）</p></article>
+<article><h3>打結先當剩一半</h3><p>作者估強度時一律以打結後剩 50% 計；選結則先看好不好認、好不好檢查。（p.43）</p></article>
+<article><h3>摩擦幫下放、扯上拉</h3><p>原書例子繩子半圈繞過鋼管（µ 假設 0.2），100 kg 下放只需拉住約 53 kg，上拉卻要約 187 kg。（p.83–84）</p></article>
+<article><h3>高支點看合力方向</h3><p>合力落在架腳範圍內才穩；絞盤裝在架上時，合力就變成作業繩本身的方向。（p.97、p.148–149）</p></article>
+<article><h3>弱點多半在人</h3><p>作者說在正常作業下，還沒聽過來源可靠的器材突然斷裂；備援應該用來擋住可預見的失誤與誤用。（p.120）</p></article>
+</div>
+<p class="note">本頁是觀念導讀，不是操作規範，也不能取代實作訓練、原廠說明或單位規定。書中數字多為作者的例題假設，或特定繩索與器材的個別測試值，不可直接當成你手上裝備的強度。</p>
+<h3>依需要挑章節</h3>
+<div class="tablewrap" tabindex="0" role="region" aria-label="依任務挑章節"><table><thead><tr><th scope="col">想弄懂的事</th><th scope="col">先讀</th></tr></thead><tbody>
+<tr><td>kN 是什麼、器材標示怎麼看</td><td><a href="#forces">質量、力與向量</a>、<a href="#ratings">器材標示與安全係數</a>、<a href="#carabiners">鉤環</a></td></tr>
+<tr><td>裝備挑選、保養與檢查</td><td><a href="#ropes">繩索與邊緣保護</a>、<a href="#knots">繩結</a>、<a href="#inspection">檢查與紀錄</a></td></tr>
+<tr><td>拖拉系統為什麼拉不動</td><td><a href="#mechanical-advantage">機械利益</a>、<a href="#friction">摩擦與滑輪效率</a></td></tr>
+<tr><td>橫渡、斜向運送</td><td><a href="#highlines">高空橫渡</a>、<a href="#skate-block">滑移繩系統</a></td></tr>
+<tr><td>三腳架、單桿架會不會倒</td><td><a href="#torque">力矩</a>、<a href="#tripods">三腳架</a>、<a href="#gin-poles">單桿架</a>、<a href="#winches">動力絞盤機</a></td></tr>
+<tr><td>救援系統怎麼配置</td><td><a href="#redundancy">冗餘</a>、<a href="#dual-main">雙主繩</a>、<a href="#rope-8mm">8 mm 系統</a>、<a href="#litter">擔架吊掛</a></td></tr>
+</tbody></table></div>
+<h3>單位怎麼換</h3>
+<p>1 kN 約等於 100 kg 靜止懸掛的重量（取 g≈10 m/s²，p.8）。原書有些圖表直接用 kg 或 kgf 表示力，本頁多附上 kN 對照：橫渡、機械利益、摩擦三章以 1 kgf≈10 N 概算，力矩章用 9.81 N，兩者差約 2%。</p>
+<p class="src"><small>本章彙整自原書各章，頁碼見各項。</small></p>
+</section>
+<section id="forces" data-title="質量、力、向量與墜落係數">
+<h2>質量、力、向量與墜落係數</h2>
+<p class="lead">公斤講的是質量，牛頓（N）講的是力。力有大小也有方向，所以繩索系統裡的力不能直接相加。墜落係數只能當粗略指標。</p>
+
+<h3>質量（mass）</h3>
+<p>質量由體積與密度決定：質量＝體積 × 密度（p.6）。</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="原書列出的材料密度"><table><thead><tr><th scope="col">材料</th><th scope="col">密度（kg/m<sup>3</sup>）</th></tr></thead><tbody>
+<tr><td>水</td><td>1,000</td></tr>
+<tr><td>不鏽鋼</td><td>7,982</td></tr>
+<tr><td>軟鋼</td><td>7,850</td></tr>
+<tr><td>鈦</td><td>4,520</td></tr>
+<tr><td>鋁</td><td>2,705</td></tr>
+<tr><td>混凝土</td><td>2,400</td></tr>
+</tbody></table></div>
+<p>例：0.2 m × 0.3 m × 0.212 m 的鋼塊（p.6）</p>
+<p class="formula">0.01272 m<sup>3</sup> × 7,850 kg/m<sup>3</sup> ＝ 99.852 kg ≈ 100 kg</p>
+
+<h3>力（force）與重量（weight）</h3>
+<p>力是兩個物體之間的交互作用，屬於向量（vector）。畫圖時用箭頭表示：線長代表大小，箭頭代表方向（p.6）。重量是質量受重力影響而施加的力，單位是 N；作者認為「重量用公斤計」的習慣，日常無妨，但會妨礙理解架設物理（p.7）。</p>
+<p class="formula">F ＝ m × a　　W ＝ m × g</p>
+<p>100 kg 的人或物，取 g ＝ 9.81 m/s<sup>2</sup> 時 W ＝ 981 N；現場估算取 g ≈ 10 m/s<sup>2</sup>，W ≈ 1,000 N ＝ 1 kN（p.7–8）。物體靜止時，作用在它上面的力彼此平衡，例如桌面以約 1 kN 向上頂住 100 kg 的鋼塊（p.7–8）。</p>
+<p>重量會隨重力改變。同樣 100 kg 的人，在月球（g ＝ 1.62 m/s<sup>2</sup>）只有 162 N（p.8）。</p>
+<p>鉤環（carabiner）上的「&lt;-&gt; 30 kN」，換算成靜止懸掛質量是 30,000 N ÷ 10 m/s<sup>2</sup> ＝ 3,000 kg（p.8）。</p>
+
+<h3>向量相加與合力（resultant）</h3>
+<p>純量（scalar）只有大小，例如速率、金額；向量另有方向，例如速度、力。向量相加時，把第二個箭頭的尾端接到第一個的頭端，從起點畫到終點就是合力，相加順序不影響結果。原書例：向右下 4 N 加向左下 3 N（圖中兩者互相垂直），合力量得 5 N，不是 7 N（p.9–10）。</p>
+
+<h3>用力三角形估繩索張力</h3>
+<p>100 kg 掛在分力板上，左右各一條繩拉向固定點（anchor）。分力板靜止時，三個力頭尾相接會圍成封閉三角形。已知垂直邊代表 100 kg，量另外兩邊的比例就能估出張力；現場可在地上畫線，再用細繩或樹枝比長度（p.10–11）。</p>
+<figure class="diagram"><svg viewBox="0 0 720 380" role="img" aria-label="分力板三條繩索與力三角形：垂直 100 公斤，左固定點約 0.85 kN，右固定點約 0.43 kN">
+<defs><marker id="forces-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b75c2d"/></marker></defs>
+<line x1="220" y1="200" x2="151.8" y2="55.3" stroke="#214e3b" stroke-width="4"/>
+<line x1="220" y1="200" x2="363.4" y2="108.7" stroke="#214e3b" stroke-width="4"/>
+<line x1="220" y1="200" x2="220" y2="305" stroke="#214e3b" stroke-width="4"/>
+<circle cx="220" cy="200" r="11" fill="#8a9a88"/>
+<rect x="195" y="305" width="50" height="34" fill="#8a9a88"/>
+<text x="152" y="40" font-size="18" text-anchor="middle" fill="#253b35">左固定點 0.85 kN</text>
+<text x="372" y="92" font-size="18" text-anchor="middle" fill="#253b35">右固定點 0.43 kN</text>
+<text x="220" y="368" font-size="18" text-anchor="middle" fill="#253b35">懸掛 100 kg（約 1 kN）</text>
+<text x="238" y="216" font-size="17" fill="#253b35">分力板</text>
+<line x1="590" y1="80" x2="590" y2="300" stroke="#b75c2d" stroke-width="3.5" marker-end="url(#forces-arr)"/>
+<line x1="590" y1="300" x2="510.3" y2="130.9" stroke="#b75c2d" stroke-width="3.5" marker-end="url(#forces-arr)"/>
+<line x1="510.3" y1="130.9" x2="590" y2="80" stroke="#b75c2d" stroke-width="3.5" marker-end="url(#forces-arr)"/>
+<text x="603" y="196" font-size="18" fill="#253b35">v3：100 kg</text>
+<text x="532" y="228" font-size="18" text-anchor="end" fill="#253b35">v1：85 kg</text>
+<text x="536" y="90" font-size="18" text-anchor="end" fill="#253b35">v2：43 kg</text>
+<text x="560" y="345" font-size="18" text-anchor="middle" fill="#253b35">力三角形（三力和為零）</text>
+</svg><figcaption>自繪示意：依原書 p.11 的量測值（100、85、43）按比例畫出。</figcaption></figure>
+<div class="tablewrap" tabindex="0" role="region" aria-label="原書分力板例子的力值"><table><thead><tr><th scope="col">位置</th><th scope="col">相當質量</th><th scope="col">取 g≈10</th><th scope="col">原書括號值</th></tr></thead><tbody>
+<tr><td>分力板下方垂直繩</td><td>100 kg</td><td>1 kN</td><td>0.98 kN</td></tr>
+<tr><td>左固定點（藍繩）</td><td>85 kg</td><td>0.85 kN</td><td>0.833 kN</td></tr>
+<tr><td>右固定點（紅繩）</td><td>43 kg</td><td>0.43 kN</td><td>0.421 kN</td></tr>
+</tbody></table></div>
+<p>85 kg 加 43 kg 並不等於 100 kg，向量相加和一般加法不同（p.11）。</p>
+
+<h3>墜落係數（fall factor, FF）</h3>
+<p class="formula">墜落係數 ＝ 墜落距離 ÷ 系統中可吸收衝擊的繩長</p>
+<p>這個詞源自攀岩，只是衝擊嚴重度的概略指標，接到其他非剛性系統時常被誤用。作者個人強烈傾向把它留給攀岩，認為繩索作業只要記得隨時把墜落距離降到最小（p.12）。</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="原書五種墜落情境"><table><thead><tr><th scope="col">情境（挽索長 1 m）</th><th scope="col">墜落距離 ÷ 繩長</th><th scope="col">FF</th></tr></thead><tbody>
+<tr><td>挽索向上繃緊到頭頂固定點，無法墜落</td><td>0 ÷ 1 m</td><td>0</td></tr>
+<tr><td>固定點與吊帶接點同高</td><td>1 m ÷ 1 m</td><td>1</td></tr>
+<tr><td>固定點在腳部高度</td><td>2 m ÷ 1 m</td><td>2</td></tr>
+<tr><td>挽索接在另一條繩上，該繩再往上 1 m 到頭頂固定點</td><td>1 m ÷ 2 m</td><td>0.5</td></tr>
+<tr><td>扣在垂直鋼索上（不常見，極危險）</td><td>3 m ÷ 1 m</td><td>3</td></tr>
+</tbody></table></div>
+<figure class="diagram"><svg viewBox="0 0 720 400" role="img" aria-label="固定點高低不同時的墜落距離：係數 0、1、2">
+<g stroke="#8a9a88" stroke-width="2.5" stroke-dasharray="6 6"><line x1="20" y1="170" x2="700" y2="170"/></g>
+<g fill="#214e3b"><rect x="111" y="79" width="18" height="18"/><rect x="391" y="161" width="18" height="18"/><rect x="631" y="241" width="18" height="18"/></g>
+<g stroke="#214e3b" stroke-width="3.5" fill="none"><line x1="120" y1="97" x2="120" y2="170"/><path d="M340,170 C345,215 395,215 400,179"/><path d="M580,170 C585,215 635,215 640,241"/></g>
+<g fill="#253b35"><circle cx="120" cy="170" r="11"/><circle cx="340" cy="170" r="11"/><circle cx="580" cy="170" r="11"/></g>
+<g fill="none" stroke="#b75c2d" stroke-width="3" stroke-dasharray="5 4"><circle cx="340" cy="250" r="11"/><circle cx="580" cy="330" r="11"/></g>
+<g stroke="#b75c2d" stroke-width="3.5"><line x1="310" y1="170" x2="310" y2="250"/><line x1="300" y1="250" x2="320" y2="250"/><line x1="550" y1="170" x2="550" y2="330"/><line x1="540" y1="330" x2="560" y2="330"/></g>
+<g font-size="19" fill="#253b35" text-anchor="middle"><text x="120" y="40">FF 0</text><text x="360" y="40">FF 1</text><text x="600" y="40">FF 2</text>
+<text x="120" y="385">墜落 0 ÷ 繩 1 m</text><text x="360" y="385">墜落 1 m ÷ 繩 1 m</text><text x="600" y="385">墜落 2 m ÷ 繩 1 m</text></g>
+<g font-size="17" fill="#253b35"><text x="20" y="160">起始高度</text><text x="262" y="236">1 m</text><text x="502" y="286">2 m</text></g>
+</svg><figcaption>自繪示意：方塊為固定點，實心圓為吊帶接點，虛線圓為墜落後位置。挽索皆為 1 m。</figcaption></figure>
+<p class="note">限制：繩結收緊、多股繩分擔衝擊（如固定點端的繩耳）、系統中固定元件的撓曲與位移、繩與中間連接件的摩擦，都很難算進去。所以通常只用 FF2、FF1、FF0.5（或許 FF0.2）這類簡單比值表示（p.13）。</p>
+<div class="quick"><strong>訓練討論</strong><ul>
+<li>看到裝備標 30 kN，能否說出它是力，並換算成大約多少靜止質量？</li>
+<li>用力三角形說明：為什麼兩個固定點受力相加可以超過 100 kg？</li>
+<li>本隊常見的挽索掛法，固定點高度對應哪一種墜落距離？</li>
+</ul></div>
+<p class="src"><small>原書 p.6–13（PDF 第 10–17 頁）</small></p>
+</section>
+
+<section id="ratings" data-title="器材標示與安全係數">
+<h2>器材標示與安全係數</h2>
+<p class="lead">器材上的 kN 是在特定測試方式下的強度，不是日常可以加到的負荷。系統安全係數要找出最弱的一環，再和預期最大受力相比。</p>
+
+<h3>箭頭與 kN 標示</h3>
+<p>各產業、各國對這些術語的用法差異不小（p.14）。鉤環通常有三組箭頭，各指一種在兩根平行圓柱銷之間拉伸的測試（p.14）：</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="鉤環三種強度測試條件"><table><thead><tr><th scope="col">標示的強度</th><th scope="col">閘門（gate）</th><th scope="col">銷徑</th></tr></thead><tbody>
+<tr><td>長軸</td><td>關閉</td><td>12 mm</td></tr>
+<tr><td>長軸</td><td>開啟</td><td>12 mm</td></tr>
+<tr><td>短軸</td><td>關閉</td><td>10 mm</td></tr>
+</tbody></table></div>
+<p>數值只適用這些測試條件；換成扁帶環（sling）或其他五金，結果就會不同（p.15）。「30 kN」最常指某一受力方向的最小斷裂強度（MBS），約等於靜止懸掛 3,000 kg（30,000 N ÷ 10）（p.15）。</p>
+
+<h3>MBS 與三個標準差（3-sigma）</h3>
+<p>同一批鉤環拿去拉斷，數值會因原料與製程而分散，理想上接近常態分布。分散程度用標準差 σ 表示，σ 越小代表各件越接近平均值。許多廠商表示以下式訂定 MBS（p.15）：</p>
+<p class="formula">MBS ＝ 平均斷裂強度 − 3σ</p>
+<p>常態分布下約 99.7% 落在平均值 ±3σ 內；剩下 0.3% 的一半，也就是約 0.15%（每千個 1.5 個），可能合理地在低於標示 MBS 時斷裂，另外約 99.85% 應高於它（p.15–16）。</p>
+<p>三批鉤環平均都是 30 kN（p.16）：</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="三種標準差算出的 MBS"><table><thead><tr><th scope="col">σ</th><th scope="col">算式</th><th scope="col">MBS</th></tr></thead><tbody>
+<tr><td>0.5 kN</td><td>30 − 3 × 0.5</td><td>28.5 kN</td></tr>
+<tr><td>1.0 kN</td><td>30 − 3 × 1.0</td><td>27.0 kN</td></tr>
+<tr><td>1.5 kN</td><td>30 − 3 × 1.5</td><td>25.5 kN</td></tr>
+</tbody></table></div>
+<figure class="diagram"><svg viewBox="0 0 720 370" role="img" aria-label="平均同為 30 kN 的三條常態分布曲線，標準差越大，MBS 越低">
+<line x1="50" y1="290" x2="670" y2="290" stroke="#8a9a88" stroke-width="2.5"/>
+<polyline fill="none" stroke="#214e3b" stroke-width="3.5" points="180,290 210,290 240,289.9 255,289.5 270,287.6 285,280.5 300,260.8 315,220.1 330,159.3 345,99.9 360,74.6 375,99.9 390,159.3 405,220.1 420,260.8 435,280.5 450,287.6 465,289.5 480,289.9 510,290"/>
+<polyline fill="none" stroke="#b75c2d" stroke-width="3.5" stroke-dasharray="10 5" points="105,290 150,289.8 180,288.8 210,285.3 240,275.4 270,255 300,224.7 330,194.9 345,185.6 360,182.3 375,185.6 390,194.9 420,224.7 450,255 480,275.4 510,285.3 540,288.8 570,289.8 615,290"/>
+<polyline fill="none" stroke="#8a9a88" stroke-width="3.5" points="60,289.7 90,289.2 120,287.9 150,285.3 180,280.3 210,272.1 240,260.5 270,246.4 300,232.5 330,222.1 360,218.2 390,222.1 420,232.5 450,246.4 480,260.5 510,272.1 540,280.3 570,285.3 600,287.9 630,289.2 660,289.7"/>
+<g stroke="#253b35" stroke-width="2.5"><line x1="90" y1="290" x2="90" y2="306"/><line x1="180" y1="290" x2="180" y2="306"/><line x1="270" y1="290" x2="270" y2="306"/><line x1="360" y1="290" x2="360" y2="306"/></g>
+<g font-size="17" fill="#253b35" text-anchor="middle"><text x="90" y="326">25.5</text><text x="180" y="326">27.0</text><text x="270" y="326">28.5</text><text x="360" y="326">平均 30</text><text x="360" y="358">拉斷強度（kN）；刻線為各批 MBS</text></g>
+<g stroke-width="3.5"><line x1="490" y1="74" x2="535" y2="74" stroke="#214e3b"/><line x1="490" y1="104" x2="535" y2="104" stroke="#b75c2d" stroke-dasharray="10 5"/><line x1="490" y1="134" x2="535" y2="134" stroke="#8a9a88"/></g>
+<g font-size="17" fill="#253b35"><text x="545" y="80">σ＝0.5 kN</text><text x="545" y="110">σ＝1.0 kN</text><text x="545" y="140">σ＝1.5 kN</text></g>
+</svg><figcaption>自繪示意：常態分布曲線，數值取自原書 p.16。</figcaption></figure>
+<p>因此自行測試時，量到的值遠高於 MBS 不一定代表做得好，也可能是 σ 大、廠商為了涵蓋不穩定的製程而把 MBS 訂得保守（p.16）。</p>
+
+<h3>3σ 的限制</h3>
+<p>作者的測試中，單一鉤環的破壞方式相當可預期，分布大致常態。但多元件組合（例如兩個雙滑輪組成的小型拖拉系統）若破壞方式不只一種，分布可能出現多個高峰；假設 σ 大到 5 kN，平均 30 kN 的組合，3σ MBS 只剩 15 kN（p.17）。</p>
+<p>吊帶、扁帶環等縫製品常改以「抽樣全部不低於規定值」認證。多數攀岩扁帶環標 22 kN，作者認為不太可能是 3σ 值；EN 566 要求單一樣品在 10 mm 銷間至少 22 kN。作者舉的假想情形：新品可能撐到 50 kN，用了 20 年後在 25 kN 斷裂，雖仍高於標示，卻已失去一半新品強度（p.17）。</p>
+
+<h3>正常使用可以加多少：DF、SF、WLL、SWL</h3>
+<p>鉤環受力後，移除負荷能回復原狀的是彈性變形，回不去的是塑性變形。在到達 MBS 之前就可能永久變形；反覆重負荷造成疲勞，最後也可能在低於 MBS 時破壞。部分廠商明訂連接件負荷不得超過 MBS 的 25%（p.18）。</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="四個名詞的訂定者與算法"><table><thead><tr><th scope="col">名詞</th><th scope="col">誰訂</th><th scope="col">意思</th></tr></thead><tbody>
+<tr><td>設計係數 DF（design factor）</td><td>設計者或廠商</td><td>MBS 與正常使用最大負荷的比值</td></tr>
+<tr><td>安全係數 SF／FoS（safety factor）</td><td>通常由產業規範</td><td>可能和 DF 差很多</td></tr>
+<tr><td>工作負荷限制 WLL</td><td>廠商</td><td>WLL ＝ MBS ÷ DF，不分行業</td></tr>
+<tr><td>安全工作負荷 SWL</td><td>依特定用途</td><td>SWL ＝ MBS ÷ SF</td></tr>
+</tbody></table></div>
+<p>例：鋼製鉤環長軸 3σ MBS 50 kN，廠商訂 DF 4（p.19）：</p>
+<ul>
+<li>WLL ＝ 50 ÷ 4 ＝ 12.5 kN。正常使用絕不可超過；一旦超過，雖不應在 MBS 以下斷裂，仍應停用並銷毀。</li>
+<li>某國娛樂吊掛（吊飛演員）規範 SF 10：SWL ＝ 50 ÷ 10 ＝ 5 kN。</li>
+<li>另一國救援規範五金 SF 5：SWL ＝ 50 ÷ 5 ＝ 10 kN。</li>
+</ul>
+
+<h3>整個系統的安全係數</h3>
+<p class="formula">安全係數 ＝ 系統中最弱環節的強度 ÷ 預期最大受力</p>
+<p>原書舉一段對話：兩個人、最壞約 300 kg（3 kN），操作者隨口回答「10:1」。照字面等於宣稱系統承受 3 kN × 10 ＝ 30 kN（約 3,000 kg）都沒問題（p.20）。</p>
+
+<h3>案例一：雙繩下降系統（p.20）</h3>
+<p>假設固定點 100 kN、繩 30 kN、鉤環 24 kN，打結後繩強度減半。最弱處是打結的繩：30 × 50% ＝ 15 kN。預期最大受力取後備裝置的最大容許值 6 kN。</p>
+<p class="formula">FoS ＝ 15 kN ÷ 6 kN ＝ 2.5</p>
+<p>作者指出，這樣分析用不到「靜態」「動態」等字眼，只看系統在可預見負荷下的狀況。</p>
+
+<h3>案例二：靜止的 90 度轉向系統（p.21）</h3>
+<p>負載 306 kg（3 kN）；固定點 100 kN、滑輪 30 kN（效率 100%）、繩 30 kN（無延展）、繩結處剩 50%、鉤環 24 kN。滑輪把繩轉向 90 度，受力為繩張力的 1.41 倍：3 × 1.41 ＝ 4.23 kN。</p>
+<figure class="diagram"><svg viewBox="0 0 720 370" role="img" aria-label="繩索經滑輪轉向 90 度，繩張力 3 kN，滑輪受力 4.23 kN">
+<defs><marker id="ratings-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b75c2d"/></marker></defs>
+<g stroke="#214e3b" stroke-width="4"><line x1="60" y1="100" x2="360" y2="100"/><line x1="360" y1="100" x2="360" y2="300"/><line x1="360" y1="100" x2="420" y2="40"/></g>
+<g fill="#214e3b"><rect x="42" y="88" width="18" height="24"/><rect x="411" y="31" width="18" height="18"/></g>
+<circle cx="360" cy="100" r="15" fill="#8a9a88"/>
+<rect x="335" y="300" width="50" height="30" fill="#8a9a88"/>
+<line x1="360" y1="100" x2="275" y2="185" stroke="#b75c2d" stroke-width="4" marker-end="url(#ratings-arr)"/>
+<g font-size="18" fill="#253b35"><text x="30" y="70">主固定點 100 kN</text><text x="150" y="128">繩張力 3 kN</text><text x="374" y="240">繩張力 3 kN</text><text x="440" y="36">滑輪固定點</text><text x="382" y="112">滑輪 30 kN</text><text x="130" y="215">滑輪合力 4.23 kN</text><text x="360" y="356" text-anchor="middle">負載 3 kN</text></g>
+</svg><figcaption>自繪示意：依原書 p.21 的條件重畫。</figcaption></figure>
+<div class="tablewrap" tabindex="0" role="region" aria-label="案例二各元件安全係數"><table><thead><tr><th scope="col">元件</th><th scope="col">算式（kN）</th><th scope="col">SF</th></tr></thead><tbody>
+<tr><td>繩（打結處）</td><td>15 ÷ 3</td><td>5</td></tr>
+<tr><td>鉤環（負載端、主固定點）</td><td>24 ÷ 3</td><td>8</td></tr>
+<tr><td>主固定點</td><td>100 ÷ 3</td><td>33.3</td></tr>
+<tr><td>滑輪</td><td>30 ÷ 4.23</td><td>7.09</td></tr>
+<tr><td>滑輪上的鉤環</td><td>24 ÷ 4.23</td><td>5.67</td></tr>
+<tr><td>滑輪固定點</td><td>100 ÷ 4.23</td><td>23.64</td></tr>
+</tbody></table></div>
+<p>各元件受力不同時，原書是逐一算出 SF 再取最小值：本例系統 FoS 為 5，弱點在繩結（p.21）。</p>
+<p class="note">注意：以上強度、繩結減半與受力都是例題的假設值，不是任何特定器材的實測規格。</p>
+<div class="quick"><strong>訓練討論</strong><ul>
+<li>手邊鉤環上的三個 kN 數字，各是哪種測試條件？實際掛法和測試差在哪裡？</li>
+<li>別人說系統是「10:1」時，要追問最弱環節與預期最大受力各是多少？</li>
+<li>本單位適用的 SF 是多少、出自哪份規範？廠商 WLL 又是多少？</li>
+</ul></div>
+<p class="src"><small>原書 p.14–21（PDF 第 18–25 頁）</small></p>
+</section>
+
+<section id="carabiners" data-title="鉤環：形狀、受力方向與閘門">
+<h2>鉤環：形狀、受力方向與閘門</h2>
+<p class="lead">標示強度是在兩根 12 mm 圓銷間沿長軸拉出來的。掛寬扁帶、三向受力或閘門被頂開，實際表現就不是那個數字。</p>
+
+<h3>材質</h3>
+<p>「鋼」與「鋁」其實各包含多種合金與熱處理（例如不鏽鋼、鍍鋅熱處理合金鋼、7075-T6、6061-T5），性質差異很大。測試方法不分材質，30 kN 的鋁鉤環與 30 kN 的鋼鉤環強度相同。「鋼會先彎、鋁會無預警炸裂」這類說法，作者認為是忽略合金與處理方式的草率概括（p.22）。</p>
+
+<h3>形狀</h3>
+<div class="tablewrap" tabindex="0" role="region" aria-label="橢圓形與偏 D 形鉤環比較"><table><thead><tr><th scope="col">比較</th><th scope="col">橢圓形（oval）</th><th scope="col">偏 D 形（offset D）</th></tr></thead><tbody>
+<tr><td>受力位置</td><td>置中，長軸側（spine）與閘門側平均分擔</td><td>大部分落在較強的長軸側</td></tr>
+<tr><td>同為 22 kN 的鋁鉤環例子</td><td>64 g，較大</td><td>28 g，較小</td></tr>
+<tr><td>掛單繩以外的東西</td><td>仍置中，形狀對強度影響很小</td><td>受力移離長軸側，越偏越不像測試條件</td></tr>
+<tr><td>和器材搭配</td><td>（原書未另述）</td><td>不對稱外形與許多裝置不合，例如滑輪</td></tr>
+</tbody></table></div>
+<p>原書 p.22–24。作者提到，現代攀岩常用約 10 mm 的繩與窄扁帶，離 12 mm 銷的測試不遠，但許多其他用途並非如此（p.23）。</p>
+
+<h3>三向受力</h3>
+<p>廠商指明鉤環不可朝相隔 120 度的三個方向受力，但部分廠商顯示單一鉤環扣籃式（basket）扁帶可以接受（p.25）。</p>
+<p>RopeLab 把 34 個鋁鉤環以不同角度、方位做三向拉斷測試，扁帶夾角 0–120 度，強度最低掉到只剩 MBS 的 57%。作者據此建議：夾角 60 度以內時，鋁鉤環降額為 MBS 的 60%（p.25）。</p>
+<figure class="diagram"><svg viewBox="0 0 720 360" role="img" aria-label="鉤環上方兩股扁帶夾角 60 度，下方掛繩，形成三向受力">
+<path d="M330,190 C330,160 390,160 390,190 L390,260 C390,290 330,290 330,260 Z" fill="none" stroke="#214e3b" stroke-width="4"/>
+<g stroke="#b75c2d" stroke-width="4"><line x1="360" y1="168" x2="275" y2="20.8"/><line x1="360" y1="168" x2="445" y2="20.8"/></g>
+<line x1="360" y1="282" x2="360" y2="345" stroke="#214e3b" stroke-width="4"/>
+<path d="M325,107.4 A70,70 0 0 1 395,107.4" fill="none" stroke="#8a9a88" stroke-width="3"/>
+<g font-size="19" fill="#253b35"><text x="360" y="75" text-anchor="middle">60°</text><text x="470" y="50">扁帶兩股</text><text x="420" y="235">鋁合金鉤環</text><text x="380" y="335">繩</text><text x="30" y="170">夾角 60° 以內</text><text x="30" y="200">作者建議：以 MBS 的 60% 看待</text></g>
+</svg><figcaption>自繪示意：夾角指扁帶兩股之間的角度；圖中畫的是 60 度。</figcaption></figure>
+<p class="note">注意：這是 RopeLab 的測試與作者建議，只談鋁鉤環；超過 60 度的降額值本章沒有給。</p>
+
+<h3>寬扁帶（工業圓吊帶）</h3>
+<p>工業用圓吊帶原本多經由卸扣連接，作者觀察到越來越多人直接配鉤環用於繩索作業。RopeLab 一批測試顯示，鋁鉤環的強度損失最多可達公告 MBS 的 25%（p.25）。</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="圓吊帶搭配鋁鉤環的降額建議"><table><thead><tr><th scope="col">圓吊帶位置／鉤環</th><th scope="col">測得損失</th><th scope="col">降額後以 MBS 的</th></tr></thead><tbody>
+<tr><td>不對稱鉤環的寬端（basket 端）</td><td>最多約 25%</td><td>75%</td></tr>
+<tr><td>不對稱鉤環的窄角端（crotch）</td><td>減為 10%</td><td>90%</td></tr>
+<tr><td>橢圓形鉤環</td><td>減為 10%</td><td>90%</td></tr>
+</tbody></table></div>
+<p>原書另有一條概括建議：鋁鉤環配工業圓吊帶時，預期強度降為公告 MBS 的 75%；能選就用橢圓形；偏 D 形要讓寬吊帶受力時落在窄角端（p.25）。</p>
+<figure class="diagram"><svg viewBox="0 0 720 390" role="img" aria-label="偏 D 形鉤環：圓吊帶在寬端降為 MBS 75%，在窄角端降為 90%">
+<path d="M230,90 C230,55 180,60 170,90 L130,220 C115,292 230,292 230,220 Z" fill="none" stroke="#214e3b" stroke-width="4"/>
+<path d="M530,270 C530,305 480,300 470,270 L430,140 C415,68 530,68 530,140 Z" fill="none" stroke="#214e3b" stroke-width="4"/>
+<g fill="#b75c2d"><rect x="148" y="263" width="66" height="60"/><rect x="475" y="285" width="52" height="38"/></g>
+<g stroke="#214e3b" stroke-width="4"><line x1="200" y1="20" x2="200" y2="66"/><line x1="480" y1="20" x2="480" y2="87"/></g>
+<g font-size="18" fill="#253b35"><text x="245" y="150">長軸側</text><text x="68" y="150">閘門側</text><text x="545" y="190">長軸側</text><text x="368" y="190">閘門側</text><text x="215" y="35">繩</text><text x="495" y="35">繩</text></g>
+<g font-size="19" fill="#253b35" text-anchor="middle"><text x="180" y="350">圓吊帶在寬端</text><text x="180" y="378">以 MBS 的 75% 看待</text><text x="500" y="350">圓吊帶在窄角端</text><text x="500" y="378">以 MBS 的 90% 看待</text></g>
+</svg><figcaption>自繪示意：同一款偏 D 形鉤環上下顛倒掛，橘色為圓吊帶。限鋁合金鉤環。</figcaption></figure>
+
+<h3>滾脫（roll-out）</h3>
+<p>指掛在鉤環上的東西反過來壓開閘門並脫出。原書舉的情形：無鎖鉤環扣鋼絲、快扣下端主繩扣反方向、附固定膠套（keeper）的開放式扁帶（DMM 圖例），以及上鎖閘門受槓桿作用（p.26）。</p>
+
+<h3>固定扣眼與固定銷（captive eye／pin）</h3>
+<p>用於讓鉤環長期留在繩或扁帶端並維持方向，例如室內岩場的自動確保器。固定扣眼是打不開的接點，通常由廠商裝上縫合、壓接或插接的末端；固定銷通常要工具才能開關，使用者可自行更換。固定銷絕不可當成承重件。若繩環或扁帶環大到能穿過打開的閘門，可能部分滾脫，看似有接上，實際沒有（p.27）。</p>
+
+<h3>閘門機構</h3>
+<p>閘門能打開，就有被其他物體碰開的可能。干擾機會越高，越該選不易打開的機構，代價是操作較複雜（p.27）。下表為原書介紹的 DMM 五種閘門（p.28）：</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="五種閘門機構"><table><thead><tr><th scope="col">類型</th><th scope="col">開啟動作</th><th scope="col">說明</th></tr></thead><tbody>
+<tr><td>無鎖閘門（snap gate）</td><td>單動作</td><td>直接壓開</td></tr>
+<tr><td>螺旋鎖（screw gate）</td><td>雙動作</td><td>旋上螺紋套筒上鎖</td></tr>
+<tr><td>自動上鎖</td><td>雙或三動作</td><td>彈簧套筒</td></tr>
+<tr><td>DMM Duro-Lock</td><td>四動作</td><td>碰到其他物體時最不容易打開</td></tr>
+<tr><td>ANSI 閘門</td><td>三動作</td><td>加強型，可抵抗橫越閘門的 16 kN</td></tr>
+</tbody></table></div>
+
+<h3>閘門要不要反向</h3>
+<p>這個做法來自攀岩者帶的上鎖鉤環不多：需要防滾脫時，兩個無鎖鉤環讓閘門相對（打開時呈 X 形），有時可代替一個上鎖鉤環。有人誤以為任何兩個鉤環併用都要反向。作者認為上鎖鉤環反向沒有好處，個人偏好併排、同向，方便扣上與解開（p.28）。</p>
+<div class="quick"><strong>訓練討論</strong><ul>
+<li>我們常用的掛法中，哪些和 12 mm 銷的測試條件差很多（寬扁帶、多股、滑輪、三向）？</li>
+<li>偏 D 形鉤環配圓吊帶時，能否指出哪一端是寬端、哪一端是窄角端？</li>
+<li>哪些位置的閘門最容易碰到岩角或其他器材？目前用的是哪種機構？</li>
+</ul></div>
+<p class="src"><small>原書 p.22–28（PDF 第 26–32 頁）</small></p>
+</section>
+<section id="ropes" data-title="繩索材料、邊緣保護與扁帶">
+<h2>繩索材料、邊緣保護與扁帶</h2>
+<p class="lead">繩子怎麼織、用什麼纖維、走在什麼邊緣上，都會影響它撐不撐得住。作者的測試中，粗繩比細繩耐磨；要承受衝擊時，輕薄的護套幾乎沒有作用。</p>
+
+<h3>構造</h3>
+<p>常用的編織夾心繩（kernmantle）：繩芯（core）通常占強度 50% 以上並決定彈性，繩皮（sheath）包覆保護。也有繩芯同樣用編織的雙層編織繩，例如怕熱的 Dyneema 芯配耐熱耐磨的 Technora 皮（p.29）。</p>
+
+<h3>最低強度：作者的主張</h3>
+<p>作者認為供人員懸掛的「繩」應與輔助繩（accessory cord）分開定義，不論直徑都要有最低強度（p.29）。推算起點是一般公認（作者也說這個值有些爭議）動態事件中人體受力上限 6 kN，來自可接受減速度 6 g 與著裝人員 100 kg（p.30）：</p>
+<p class="formula">F = m × a = 100 kg × 6 × 9.8 m/s² = 5,880 N（原書取 6 kN）</p>
+<p>作者以安全係數（safety factor）2 為絕對底線，得到 12 kN；又假設打結會讓強度減半，所以建議的最低要求是：未打結 24 kN、含端末結 12 kN（p.30）。</p>
+<figure class="diagram">
+<svg viewBox="0 0 720 280" role="img" aria-label="長條圖：人體受力上限 6 kN，含端末的最低繩強 12 kN，未打結的最低繩強 24 kN">
+<g fill="#253b35" font-size="18">
+<text x="200" y="62" text-anchor="end">人體受力上限</text>
+<text x="200" y="142" text-anchor="end">含端末結最低</text>
+<text x="200" y="222" text-anchor="end">未打結最低</text>
+<text x="335" y="62">6 kN</text>
+<text x="443" y="142">12 kN（6 × 2）</text>
+<text x="659" y="222">24 kN</text>
+</g>
+<rect x="215" y="38" width="108" height="36" fill="#b75c2d"/>
+<rect x="215" y="118" width="216" height="36" fill="#214e3b"/>
+<rect x="215" y="198" width="432" height="36" fill="#8a9a88"/>
+<line x1="215" y1="22" x2="215" y2="254" stroke="#253b35" stroke-width="2.5"/>
+</svg>
+<figcaption>自繪示意：作者的最低繩強推算（p.30），長度依 kN 等比例。</figcaption>
+</figure>
+
+<h3>纖維材料</h3>
+<div class="tablewrap" tabindex="0" role="region" aria-label="繩索纖維特性比較"><table>
+<thead><tr><th scope="col">材料</th><th scope="col">優點</th><th scope="col">限制</th></tr></thead>
+<tbody>
+<tr><th scope="row">尼龍（Nylon，聚醯胺 PA）</th><td>使用歷史久、特性清楚、堅韌、普及</td><td>濕了強度少 10–20%（p.30）</td></tr>
+<tr><th scope="row">聚酯（polyester）</th><td>用於低延展繩；看來比尼龍耐磨；濕了不掉強度</td><td>不如尼龍普及（p.30）</td></tr>
+<tr><th scope="row">超高分子量聚乙烯（UHMWPE，如 Dyneema）</th><td>強</td><td>熔點低、很滑；作者認為不應打結（p.30）</td></tr>
+<tr><th scope="row">芳綸（aramid，如 Technora、Twaron、Kevlar）</th><td>強、相對耐磨、極耐熱、不熔化</td><td>貴、不耐反覆彎折、對下降器等裝備磨耗較大（p.30–31）</td></tr>
+</tbody></table></div>
+
+<h3>耐磨：作者自己的測試</h3>
+<p>繩子耐磨沒有標準測法。作者讓砂帶機順著受力繩磨、角磨機橫向磨，並放慢轉速避免熔化（p.31）。</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="作者耐磨測試的觀察"><table>
+<thead><tr><th scope="col">比較</th><th scope="col">作者的觀察</th></tr></thead>
+<tbody>
+<tr><th scope="row">粗細</th><td>粗繩明顯較耐；6 mm 繩遇邊緣或粗糙物要極度小心。理論上 (11 ÷ 5.5)² = 4 倍（推論，非測值）（p.31）</td></tr>
+<tr><th scope="row">聚酯對尼龍</th><td>聚酯似乎撐約 2 倍。11 mm Sterling HTP 對 11 mm Edelrid Super Static；9 mm HTP 對 8 mm Sterling Aztek（後者直徑不同，解讀要留意）（p.32）</td></tr>
+<tr><th scope="row">8 mm Technora 皮</th><td>多數測試至少追平 11 mm 尼龍，仍不如 11 mm 聚酯；值得野外搜救考慮（p.32）</td></tr>
+<tr><th scope="row">摩擦方向</th><td>與纖維平行比橫切纖維撐得久（p.32）</td></tr>
+</tbody></table></div>
+<p>芳綸遇熱碳化而不熔化，熱刀封不了。作者改為：纏緊電氣膠帶、連膠帶切斷、繩端上瞬間膠待乾、拆膠帶、繩皮末端周圍再上膠待乾（p.32）。</p>
+
+<h3>繩索保護與邊緣保護</h3>
+<p>輕薄布套在慎選過邊路線、單人體重使用時能避免繩皮起毛，動態事件中幾乎無效。套式護套要選不熔化、厚而多層、能固定在危險邊緣的（p.33）。最好用高固定點、吊臂或三腳架（tripod）完全避開接觸，避不開就分散負荷；這也保護建物。雖然預期只掛一人，備援系統允許的力可到 6 kN（p.34）。</p>
+<p>繩子繞過 90 度岩石或混凝土邊緣時，張力約加倍。原書例子：拉起懸在邊緣外的 100 kg，感覺像 200 kg；邊緣放好的滑輪（pulley），約像 110 kg（p.34）。以 9.8 換算：100 kg 約 0.98 kN、200 kg 約 1.96 kN、110 kg 約 1.08 kN。</p>
+<figure class="diagram">
+<svg viewBox="0 0 720 340" role="img" aria-label="比較圖：拉起 100 公斤，裸露 90 度邊緣感覺像 200 公斤，邊緣加滑輪約像 110 公斤">
+<defs><marker id="ropes-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b75c2d"/></marker></defs>
+<g fill="#253b35" font-size="19" text-anchor="middle">
+<text x="170" y="34">裸露 90 度邊緣</text>
+<text x="530" y="34">邊緣放好的滑輪</text>
+<text x="130" y="76">拉力像 200 kg</text>
+<text x="490" y="64">拉力像約 110 kg</text>
+<text x="223" y="320">負載 100 kg</text>
+<text x="583" y="320">負載 100 kg</text>
+</g>
+<g fill="#8a9a88">
+<rect x="40" y="110" width="180" height="90"/>
+<rect x="400" y="110" width="180" height="90"/>
+</g>
+<g fill="none" stroke="#214e3b" stroke-width="4">
+<path d="M160 107H220Q223 107 223 110V240"/>
+<path d="M520 92H580A18 18 0 0 1 598 110V240"/>
+</g>
+<circle cx="580" cy="110" r="15" fill="#ffffff" stroke="#253b35" stroke-width="3"/>
+<circle cx="580" cy="110" r="4" fill="#253b35"/>
+<g stroke="#b75c2d" stroke-width="4" marker-end="url(#ropes-arr)">
+<line x1="160" y1="107" x2="55" y2="107"/>
+<line x1="520" y1="92" x2="415" y2="92"/>
+</g>
+<g fill="#214e3b">
+<rect x="193" y="240" width="60" height="52"/>
+<rect x="568" y="240" width="60" height="52"/>
+</g>
+</svg>
+<figcaption>自繪示意：邊緣摩擦對上拉的影響，數字為原書舉例（p.34）。</figcaption>
+</figure>
+<p>「冰塊盒」型護墊能大幅降摩擦，但不及好滑輪，重載可能熔化沾繩。可釋放式固定架繩（rig-for-rescue）經確保器，下方有安全落腳處時，放下失能人員遠快於繩上一對一救援；否則須上拉，高效止回裝置（PCD）與邊緣滑輪很重要（p.34）。作者並展示開發中的獨立軸承邊緣滾輪原型（p.34–35）。</p>
+
+<h3>扁帶環與吊帶（sling）</h3>
+<div class="tablewrap" tabindex="0" role="region" aria-label="原書照片中的扁帶標示強度"><table>
+<thead><tr><th scope="col">原書範例</th><th scope="col">標示強度</th></tr></thead>
+<tbody>
+<tr><td>Edelrid 8 mm Dyneema 車縫扁帶環</td><td>22 kN</td></tr>
+<tr><td>DMM 11 mm Dyneema 車縫扁帶環</td><td>22 kN</td></tr>
+<tr><td>CMC 25 mm 尼龍車縫扁帶環</td><td>24 kN</td></tr>
+<tr><td>Edelrid 25 mm 尼龍管狀扁帶（使用時打結）</td><td>20 kN（未打結值）</td></tr>
+</tbody></table></div>
+<p>Dyneema 又滑又怕熱。結在受力下一定會移動生熱，快速加載時不是整個滑脫，就是熱到損傷或切斷材料，所以只以車縫成品使用。尼龍扁帶堅韌，可裁段後依現場繞設再打結（如原書的 Tape Knot）（p.36）。</p>
+<p>扁帶每根纖維都曝露在空氣與光線下，看來劣化比繩子嚴重；長期戶外日曬會遠早於常說的「10 年」就大幅變弱（p.36）。</p>
+
+<h3>工業吊掛用圓吊帶</h3>
+<p>圓吊帶（round sling）適用標準不同，標的是工作負荷限制（WLL），繩索裝備看的是最小斷裂強度（MBS）。原書紫色吊帶標 WLL 1,000 kg，沒給 MBS 與設計係數（design factor）。作者推測係數大概是 7：</p>
+<p class="formula">1,000 kg × 9.8 × 7 = 68.6 kN（約 70 kN，僅為推估）</p>
+<p>但 WLL 很可能不是用兩個 12 mm 插銷或鉤環（carabiner）測的，實際 MBS 無法可靠得知；寬吊帶也會削弱鉤環（p.36–37）。</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="圓吊帶標示與替代品"><table>
+<thead><tr><th scope="col">項目</th><th scope="col">內容</th></tr></thead>
+<tbody>
+<tr><th scope="row">吊牌顏色（芯材）</th><td>藍＝聚酯、綠＝尼龍、橘＝聚乙烯（p.37）</td></tr>
+<tr><th scope="row">外套顏色（WLL）</th><td>紫 1,000、綠 2,000、黃 3,000 kg（p.37）</td></tr>
+<tr><th scope="row">Texora COMPACT</th><td>高處作業用，MBS 100 kN，EN 354、EN 795、ANSI Z359，較好掛鉤環（p.37）</td></tr>
+<tr><th scope="row">鋼索吊帶</th><td>固定物可能傷軟吊帶時，可考慮兩端帶眼的鋼索吊帶（p.38）</td></tr>
+</tbody></table></div>
+<p class="note">注意：耐磨結果來自作者自己的測試與特定繩款，不是標準測試。原書說一般情況打結保留約一半強度，但用舊又濕的 100% 尼龍繩曾低於 50%（p.43）。</p>
+<div class="quick"><strong>訓練討論</strong><ul>
+<li>我們的繩子皮和芯各是什麼材料？濕了會差多少？</li>
+<li>訓練場地的哪些邊緣，目前只靠輕薄護套？能否改用高支點或滑輪？</li>
+<li>隊上有沒有工業吊帶混在救援裝備裡？它的 MBS 說得出來嗎？</li>
+</ul></div>
+<p class="src"><small>原書 p.29–38（PDF 第 33–42 頁）</small></p>
+</section>
+
+<section id="knots" data-title="繩結的分類、整理與強度">
+<h2>繩結的分類、整理與強度</h2>
+<p class="lead">作者的結論：選繩結先看好不好用、好不好檢查，而不是爭哪個強 10%；估強度時，一律當打結後剩一半。</p>
+
+<h3>三種名稱</h3>
+<p>作者認為大家常把繩結講得太複雜，廣義上接繩結與繫結都算繩結（knot）（p.39）。</p>
+<ul>
+<li><strong>接繩結（bend）</strong>：把兩個繩端接起來，例如做成普魯士繩環，或把兩條繩接長（p.39）。</li>
+<li><strong>繫結（hitch）</strong>：要繞在某個物體上才成形，抽掉物體就散。常見的是掛在鉤環上的義大利半扣（Munter hitch），以及打在繩上的摩擦結（常統稱普魯士結）（p.39）。</li>
+</ul>
+<figure class="diagram">
+<svg viewBox="0 0 720 280" role="img" aria-label="分類圖：廣義的繩結包含接繩結與繫結">
+<g fill="none" stroke="#214e3b" stroke-width="3">
+<path d="M360 80V115M190 150V115H530V150"/>
+<rect x="260" y="28" width="200" height="52" rx="8"/>
+<rect x="70" y="150" width="240" height="100" rx="8"/>
+<rect x="410" y="150" width="240" height="100" rx="8"/>
+</g>
+<g fill="#253b35" font-size="19" text-anchor="middle">
+<text x="360" y="61">繩結 knot（廣義）</text>
+<text x="190" y="190">接繩結 bend</text>
+<text x="190" y="227">兩個繩端相接</text>
+<text x="530" y="190">繫結 hitch</text>
+<text x="530" y="227">要靠物體才成形</text>
+</g>
+</svg>
+<figcaption>自繪示意：原書的簡化分類（p.39）。</figcaption>
+</figure>
+<p>同一個 8 字結（figure-of-eight），依打法與用途可以有不同身分：回穿 8 字結、繩圈 8 字結（on the bight）、接兩端的 Flemish bend（p.39）。名稱也隨地區語言而異，例如法文把雙套結（clove hitch）叫 Noeud de Cabestan，義大利半扣叫 Noeud Demi Cabestan，字面是「半個雙套結」（p.39–40）。定向 8 字結（Directional-8）有兩種版本，何者「正確」爭論很多；若依 Ashley 的繩結大全（1944 年初版），兩者其實都屬稱人結（bowline）家族（p.40）。</p>
+
+<h3>整理與收緊</h3>
+<p>結沒整理好、沒收緊，使用中可能變形甚至鬆脫。整理（dress）指各股的相對排列；收緊（set）指使用前把結內每一股都預先拉緊到位（p.40）。</p>
+
+<h3>8 字結：受力股在內或在外</h3>
+<p>雙股 8 字結該讓哪一股受力，一直有爭論，有些書稱兩者強度可差到 10%。作者在超過 100 次拉斷測試中記錄打法，找不到任何一種比較強的根據；只能確定受力股在「外側」的版本，重載後比較難解（p.41）。</p>
+<p>他另以 1、2、3、4、5 kN 分別拉內外兩種結：受力的外側股在 2 至 3 kN 之間翻到內側位置，之後結明顯更難解（p.42）。</p>
+<figure class="diagram">
+<svg viewBox="0 0 720 280" role="img" aria-label="數線圖：外側受力的 8 字結在 2 到 3 kN 之間翻位">
+<rect x="280" y="90" width="100" height="100" fill="#b75c2d" fill-opacity="0.25"/>
+<line x1="80" y1="160" x2="640" y2="160" stroke="#214e3b" stroke-width="4"/>
+<path d="M180 148V172M280 148V172M380 148V172M480 148V172M580 148V172" stroke="#214e3b" stroke-width="3"/>
+<g fill="#253b35" font-size="19" text-anchor="middle">
+<text x="180" y="218">1 kN</text>
+<text x="280" y="218">2 kN</text>
+<text x="380" y="218">3 kN</text>
+<text x="480" y="218">4 kN</text>
+<text x="580" y="218">5 kN</text>
+<text x="330" y="42">外側受力股在此區間</text>
+<text x="330" y="72">翻到內側</text>
+</g>
+</svg>
+<figcaption>自繪示意：原書照片測試的翻位區間（p.42）；特定繩材的結果。</figcaption>
+</figure>
+
+<h3>強度：很難量準</h3>
+<p>作者說結的強度很難可靠量測，同一條新繩裁下的段打同一個結，結果都有很大差異；再加上繩齡、打結的人、材料、水分，情況又不同。只要挑構造、材料、環境與加載速率，他幾乎可以「做出」任何結論，連稱人結比 8 字結強都行（p.42）。各書的相對強度表大概來自全新繩，對現場稍舊、可能又濕的繩參考價值有限（p.43）。</p>
+<p>作者唯一的實用結論：任何結都當作可能讓繩強減半。他只在用舊、濕、100% 尼龍繩上測到保留強度低於 50%（p.43）。例如依他的假設，標 24 kN 的繩打結後以 24 × 0.5 = 12 kN 估（p.30、p.43）。</p>
+
+<h3>真正的重點：好不好用</h3>
+<p>選結要問：適合這個任務嗎？牢靠嗎？容易檢查嗎？事後解得開，或在需要時能一直鎖緊嗎？正常使用下繩子和鉤環通常不會斷，事故主因是人為失誤，所以熟悉、一眼認得出來非常要緊（p.43）。</p>
+<p>這也是作者多數任務偏好 8 字結家族的原因（個人偏好）：熟了以後，遠遠看形狀、不用翻動就能判斷對錯。他展示一種接兩條繩的 Flemish bend 變化型，牢靠、好檢查、用後好解，還多一個繩圈，過結操作時可以掛接（p.43）。</p>
+<p class="note">限制：50% 是作者用來保守估算的假設，不是保證值；舊濕尼龍繩可能更低。本章照片與打法步驟請看原書，這裡不代替實作教學。</p>
+<div class="quick"><strong>訓練討論</strong><ul>
+<li>隊上指定的結，隊友能在幾步之外看出打錯嗎？</li>
+<li>出勤前誰檢查結有沒有整理、收緊？</li>
+<li>我們的強度估算有沒有把打結、老化、浸水算進去？</li>
+</ul></div>
+<p class="src"><small>原書 p.39–44（PDF 第 43–48 頁）</small></p>
+</section>
+
+<section id="inspection" data-title="裝備檢查與紀錄">
+<h2>裝備檢查與紀錄</h2>
+<p class="lead">檢查以原廠說明為準，每件裝備要認得出身分、查得到紀錄。制度太繁瑣，反而可能做不確實或根本不做。</p>
+
+<h3>為什麼要正式檢查</h3>
+<p>使用前檢查偶爾會漏掉關鍵磨耗處，多數資料建議適任人員（competent person）至少每 6 個月依原廠規格正式檢查並留紀錄（p.45）。原書參考 ISO 22846-1/-2、AS/NZS 1891.4 與 4488.2、IRATA ICOP、SPRAT 等文件（p.45）。</p>
+
+<h3>記什麼：兩種制度</h3>
+<div class="tablewrap" tabindex="0" role="region" aria-label="使用日誌與檢查紀錄的差別"><table>
+<thead><tr><th scope="col">類型</th><th scope="col">記錄內容</th></tr></thead>
+<tbody>
+<tr><th scope="row">使用日誌（logbook）</th><td>每件裝備的每次使用：日期時間、時數、環境、人數、上升與下降次數、負荷重量、異常受力、用前用後檢查與正式檢查（p.46）</td></tr>
+<tr><th scope="row">檢查紀錄</th><td>只記正式檢查，以及異常使用後的臨時檢查；含原廠要求的目視與功能測試（p.47）</td></tr>
+</tbody></table></div>
+<p>原書引 Edelrid 1988 年的繩索日誌作法：攀爬公尺數乘 0.33、垂降公尺數乘 1.66（p.46）。例如各 100 m，分別記 100 × 0.33 = 33、100 × 1.66 = 166。這是歷史資料，原書沒有建議現在照用。</p>
+<p>常見檢查理由包括定期淘汰故障或過期品、工地與稽核要求、保固索賠、事故調查（p.47）。作者沒見過使用日誌在任何調查中起重要作用，他研究的可信事故全直接出於人為失誤或誤用；他以半年檢查取代日誌，但單位政策另有規定就難以不照做（p.47）。</p>
+
+<h3>怎麼檢查</h3>
+<p>必須遵照的是原廠說明（新品附帶、網路可查，現場有疑問就用手機翻）。通用文件裡的「範例表單」很少涵蓋各器材的特定要求，不要拿來圖方便（p.47）。結果除了「合格／不合格」，可加「隔離」：檢查者不熟這件裝備時先停用，弄懂要求並完成合規檢查後再決定（p.47）。</p>
+
+<h3>案例：鋁鉤環</h3>
+<p>四個原本相似、MBS 22 kN 的鋁鉤環，分別慢拉到 0、17.06、20.19、23.32 kN。拉完四個都還通過功能測試；作者猜除了最後一個，其餘多數人目視也會放行（p.47–48）。作者指出加載到 MBS 的 75% 就已發生不可逆的塑性變形（p.48）。換算：</p>
+<p class="formula">22 × 0.75 = 16.5 kN；17.06 ÷ 22 ≈ 78%</p>
+<p>原書另提到 Kong 在其鉤環說明中要求受力絕不可超過標示值的 1/4（p.48）。純算術舉例：標示 22 kN 的 1/4 是 5.5 kN；原書沒有說照片中的鉤環是 Kong 產品。</p>
+<figure class="diagram">
+<svg viewBox="0 0 720 280" role="img" aria-label="數線圖：鋁鉤環測試拉力 0、17.06、20.19、23.32 kN，對照 MBS 22 kN、其 75% 與四分之一">
+<line x1="60" y1="140" x2="660" y2="140" stroke="#214e3b" stroke-width="4"/>
+<g fill="#b75c2d">
+<circle cx="60" cy="140" r="8"/>
+<circle cx="469.4" cy="140" r="8"/>
+<circle cx="544.6" cy="140" r="8"/>
+<circle cx="619.7" cy="140" r="8"/>
+</g>
+<path d="M192 140V188M456 140V188M588 140V188" stroke="#8a9a88" stroke-width="3"/>
+<g fill="#253b35" font-size="18" text-anchor="middle">
+<text x="360" y="40">實際慢拉的四個力（kN）</text>
+<text x="60" y="108">0</text>
+<text x="469" y="108">17.06</text>
+<text x="545" y="108">20.19</text>
+<text x="622" y="108">23.32</text>
+<text x="192" y="218">1/4：5.5</text>
+<text x="456" y="218">75%：16.5</text>
+<text x="590" y="218">MBS：22</text>
+</g>
+</svg>
+<figcaption>自繪示意：原書測試值與參考線（p.48），水平位置依 kN 等比例。</figcaption>
+</figure>
+<p>意思是：外觀和開合正常，看不出它是否受過大力。要自己檢查裝備，就得確定自己真的懂（p.48）。</p>
+
+<h3>誰來檢查</h3>
+<p>作者指出澳洲漸漸期待第三方「檢測貼標」，品質不一：有標籤掛在背部防墜環，使用者把掛鉤扣到標籤上；有束帶穿過機械確保器掛孔，側板打不開、無法裝繩。他主張人員自己掌握檢查責任（p.48–49）。</p>
+<p>適任人員指經指定、靠知識與實務經驗受合適訓練或具資格、能正確完成任務的人（ISO 22846-2，重述）。該標準的督導與管理者兩級應能做使用前、臨時及正式檢查。作者認為基本人員要會使用前檢查，中高級還要懂各原廠的合格與淘汰細節（p.49）。</p>
+
+<h3>編號與標記</h3>
+<p>多數文件要求每件高處安全裝備都有檢查紀錄，所以要有唯一編號。作者分連接器、器材、繩索、扁帶與吊帶、安全吊帶與頭盔、緩衝器六類，用類別字母加 2–3 位數；原有 50 個鉤環再買 10 個，就編 C51 到 C60（p.49–50）。</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="各類裝備的標記方法"><table>
+<thead><tr><th scope="col">對象</th><th scope="col">作法</th></tr></thead>
+<tbody>
+<tr><th scope="row">硬體</th><td>依 SMC、Petzl 等原廠指引自行標記；作者用刻字。膠帶、油漆、指甲油多半不持久，也難一件一號（p.50–51）</td></tr>
+<tr><th scope="row">車縫品</th><td>保護車縫吊牌（通常有製造日期與額定強度）；沒序號就手寫編號，如 H02（p.51）</td></tr>
+<tr><th scope="row">繩端銅管（作者用法）</th><td>11 mm 繩套 12 mm 長銅管（內徑 11、外徑 12.65 mm），對邊 10.3 mm 六角模壓接，刻長度 42 m、編號 R03、製造年 2013、擁有者 RD（p.52）</td></tr>
+<tr><th scope="row">膠帶加熱縮管</th><td>寫在白色 PVC 膠帶上再封套；重度使用常脫落（p.52）</td></tr>
+<tr><th scope="row">彩色蠟線或蘸蠟</th><td>依製造年份分色，如 2009 年紅色繩 2019 年前停用；蘸蠟法只能分年份（p.52）</td></tr>
+</tbody></table></div>
+<p>沒標記的繩段常只能切開看內部追蹤線（tracer strand）判斷年份（p.50）。作者每次用前確認兩端標記都在（代表沒被剪短），也看是否超過最佳情況下 10 年壽命（p.52）。</p>
+
+<h3>紀錄與調閱</h3>
+<p>作者 2014 年初起用試算表：六類各一頁、每件一列、每次檢查加一欄。每半年分類排序全數檢查、移除不合格品、記結果與到期日（p.52–53）。部分產品內建 RFID，但很少能跨廠通用（p.53）。檔案放雲端，手機或工地電腦可調出供稽核（p.54）。</p>
+<p class="note">限制：以上多是作者個人做法與澳洲情境；他要求檢查內容依各原廠說明。</p>
+<div class="quick"><strong>訓練討論</strong><ul>
+<li>檢查的目的是什麼？誰做、多久一次、含哪些裝備？</li>
+<li>每件怎麼編號？記什麼、存哪裡、怎麼調閱？</li>
+<li>怎麼確保真的照原廠要求查完？遇到不熟的器材有沒有「隔離」這個選項？</li>
+</ul></div>
+<p class="src"><small>原書 p.45–54（PDF 第 49–58 頁）</small></p>
+</section>
+<section id="highlines" data-title="高空橫渡繩索系統的受力">
+<h2>高空橫渡繩索系統（highline）的受力</h2>
+<p class="lead">繩子拉得越平，固定點受力越大。以 10% 下垂、負載在正中央為例，每個固定點約承受負載重量的 2.55 倍。</p>
+<h3>用三角形拆解</h3>
+<p>兩固定點（anchor）等高、負載掛在跨距中央時，系統可切成左右兩個相同的直角三角形，各分擔一半質量。各力的大小與三角形邊長成比例。原書例子：跨距 10 m、下垂 1 m、質量 100 kg，每半邊是水平 5 m、垂直 1 m，分擔 50 kg（p.55）。</p>
+<h3>三種算法</h3>
+<ul>
+<li><strong>速算：</strong>下垂淺（作者舉例為低於 10%）時，把斜邊當成半跨距，比值約 5:1，50 × 5 = 250 kgf（原書換算約 2.50 kN）（p.56）。</li>
+<li><strong>畢氏定理：</strong>斜邊 = √(1² + 5²) = √26 ≈ 5.099；50 × 5.099 = 254.95 kgf，約 255 kgf（p.57、p.59）。</li>
+<li><strong>三角函數：</strong>繩與水平夾角 tan⁻¹(0.2) = 11.31°，負載處兩股夾角約 157.38°，結果同上（p.58–59）。</li>
+</ul>
+<p class="formula">速算公式：T ≈（負載 × 跨距）÷（4 × 下垂量）</p>
+<p>代入 100 kgf、10 m、1 m，得 250 kgf，按原書「100 kgf 約 1 kN」的換算約 2.5 kN（p.56、p.74）。</p>
+<figure class="diagram"><svg viewBox="0 0 720 290" role="img" aria-label="跨距 10 公尺、下垂 1 公尺的高空橫渡繩索，中央掛 100 公斤，每個固定點約受力 255 公斤力">
+<defs><marker id="highlines-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b75c2d"/></marker></defs>
+<line x1="60" y1="80" x2="660" y2="80" stroke="#8a9a88" stroke-width="2.5" stroke-dasharray="7 6"/>
+<line x1="360" y1="80" x2="360" y2="140" stroke="#8a9a88" stroke-width="2.5"/>
+<polyline points="60,80 360,140 660,80" fill="none" stroke="#214e3b" stroke-width="4"/>
+<line x1="60" y1="80" x2="160" y2="100" stroke="#b75c2d" stroke-width="4" marker-end="url(#highlines-arr)"/>
+<line x1="660" y1="80" x2="560" y2="100" stroke="#b75c2d" stroke-width="4" marker-end="url(#highlines-arr)"/>
+<line x1="360" y1="140" x2="360" y2="200" stroke="#b75c2d" stroke-width="4" marker-end="url(#highlines-arr)"/>
+<circle cx="60" cy="80" r="8" fill="#214e3b"/><circle cx="660" cy="80" r="8" fill="#214e3b"/>
+<g fill="#253b35" font-size="18" text-anchor="middle">
+<text x="360" y="45">跨距 10 m</text>
+<text x="408" y="105">下垂 1 m</text>
+<text x="160" y="160">固定點約 255 kgf</text>
+<text x="560" y="160">固定點約 255 kgf</text>
+<text x="360" y="228">負載 100 kg</text>
+<text x="360" y="265">兩股夾角約 157°</text>
+</g>
+</svg><figcaption>自繪示意：下垂與跨距依實際比例繪製。</figcaption></figure>
+<h3>下垂量與張力</h3>
+<p>原書表格條件：跨距 100 m、負載 1 kN（約 102 kg）。下垂越大，速算公式低估越多（p.59）。</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="下垂量與固定點張力表"><table><thead><tr><th scope="col">下垂</th><th scope="col">兩股夾角</th><th scope="col">理論張力</th><th scope="col">速算張力</th><th scope="col">速算誤差</th></tr></thead><tbody>
+<tr><td>1%</td><td>178°</td><td>25.00 kN</td><td>25.00 kN</td><td>-0.02%</td></tr>
+<tr><td>2%</td><td>175°</td><td>12.51 kN</td><td>12.50 kN</td><td>-0.08%</td></tr>
+<tr><td>5%</td><td>169°</td><td>5.02 kN</td><td>5.00 kN</td><td>-0.50%</td></tr>
+<tr><td>10%</td><td>157°</td><td>2.55 kN</td><td>2.50 kN</td><td>-1.94%</td></tr>
+<tr><td>20%</td><td>136°</td><td>1.35 kN</td><td>1.25 kN</td><td>-7.15%</td></tr>
+<tr><td>29%</td><td>120°</td><td>1.00 kN</td><td>0.86 kN</td><td>-13.50%</td></tr>
+<tr><td>50%</td><td>90°</td><td>0.71 kN</td><td>0.50 kN</td><td>-29.29%</td></tr>
+<tr><td>100%</td><td>53°</td><td>0.56 kN</td><td>0.25 kN</td><td>-55.28%</td></tr>
+</tbody></table></div>
+<h3>負載移動時</h3>
+<p>常聽到的固定點分力口訣（I-Y-T：平行時各 50%、120° 時各 100%、180° 時無限大），在 highline 上只適用於負載靜止、且只靠主跨繩（spanline）支撐、前後控制繩（control line）不受力的情況；固定點等高時就是跨距中央。其他位置要靠控制繩出力才停得住，越往固定點移動，控制繩張力越大（p.60）。</p>
+<p>理論例子：跨距 100 m、繩長 115.47 m（假設完全不伸長，中央夾角 120°）、負載 10 kN（p.60–61）：</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="負載在不同位置時的張力"><table><thead><tr><th scope="col">負載位置</th><th scope="col">主跨繩張力</th><th scope="col">控制繩張力</th></tr></thead><tbody>
+<tr><td>跨距中央</td><td>10 kN</td><td>可完全鬆弛</td></tr>
+<tr><td>A（偏向固定點 A）</td><td>7.43 kN</td><td>2.95 kN</td></tr>
+<tr><td>B（更靠近 A）</td><td>3.24 kN</td><td>6.64 kN</td></tr>
+<tr><td>C（A 正下方，理論位置）</td><td>圖示為 0</td><td>承受全部 10 kN</td></tr>
+</tbody></table></div>
+<p>結論：固定點等高時，主跨繩張力的最壞情況在跨距中央（p.61）。</p>
+<h3>預張力（pre-tension）與實測</h3>
+<p>作者認為預張力不改變固定點受力的算法：預張力高只是讓系統更平，受力仍由幾何形狀決定。繩索本身的懸垂曲線（catenary）通常可忽略，因為負載遠重於繩子，受載後兩段可視為直線（p.62）。</p>
+<p>2014 年實測（跨距 12.17 m）節錄如下（p.62）。表中各列的實測固定點受力都高於理論值；這是從原表數字看出的，原書未另作解釋。</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="高空橫渡繩索實測數據節錄"><table><thead><tr><th scope="col">繩索</th><th scope="col">質量</th><th scope="col">預張力</th><th scope="col">下垂</th><th scope="col">實測受力</th><th scope="col">理論受力</th></tr></thead><tbody>
+<tr><td>11 mm 尼龍 Edelrid SuperStatic</td><td>75 kg</td><td>1.00 kN</td><td>1.09 m</td><td>2.20 kN</td><td>2.09 kN</td></tr>
+<tr><td>11 mm 尼龍 Edelrid SuperStatic</td><td>75 kg</td><td>2.55 kN</td><td>0.76 m</td><td>3.10 kN</td><td>2.97 kN</td></tr>
+<tr><td>11 mm 尼龍 Edelrid SuperStatic</td><td>150 kg</td><td>1.54 kN</td><td>1.41 m</td><td>3.41 kN</td><td>3.26 kN</td></tr>
+<tr><td>11.1 mm 聚酯 Sterling HTP</td><td>75 kg</td><td>1.00 kN</td><td>0.73 m</td><td>3.60 kN</td><td>3.11 kN</td></tr>
+<tr><td>11.1 mm 聚酯 Sterling HTP</td><td>75 kg</td><td>2.53 kN</td><td>0.60 m</td><td>4.15 kN</td><td>3.78 kN</td></tr>
+<tr><td>11.1 mm 聚酯 Sterling HTP</td><td>150 kg</td><td>1.50 kN</td><td>0.97 m</td><td>4.95 kN</td><td>4.69 kN</td></tr>
+<tr><td>11 mm 尼龍 Edelrid 動力繩</td><td>150 kg</td><td>1.56 kN</td><td>1.64 m</td><td>2.98 kN</td><td>2.83 kN</td></tr>
+</tbody></table></div>
+<p class="note">限制：以上公式的前提是固定點等高、負載在中央；實測值僅代表表列繩索與該次配置。</p>
+<div class="quick"><strong>訓練討論</strong><ul><li>下垂從 10% 收到 5%，原書表格中的張力從 2.55 kN 變成多少？</li><li>負載往固定點移動時，哪一條繩的張力在增加？誰負責控制它？</li></ul></div>
+<p class="src"><small>原書 p.55–62（PDF 第 59–66 頁）</small></p>
+</section>
+
+<section id="skate-block" data-title="滑移繩系統（skate block）">
+<h2>滑移繩系統（skate block）</h2>
+<p class="lead">一條繩同時負責吊掛與撐開負載，張力由負載本身決定。原書實務結論：負載落地點離結構約為高度的一半。</p>
+<h3>用途與構造</h3>
+<p>常用於塔架作業，讓負載避開障礙物。繩子由地面固定點上的下放器出發，經過負載上的滑輪、上方固定點滑輪，再回到負載。和一般拉緊的導引軌道繩（tensioned track line）不同，它會自己產生張力，且張力受限於所掛負載（p.63）。</p>
+<h3>同一位置、三種系統比較</h3>
+<p>作者比較固定長度繩、拉緊軌道繩、skate block 把負載停在同一位置。滑輪靜止時，地面側拉力 T1、上方拉力 T2、重量 W 必須平衡。以力向量圖用尺量得 W = 100 mm、T1 = 67 mm、T2 = 140 mm，所以負載 1 kN 時地面固定點受 0.67 kN、上方固定點受 1.40 kN。三者幾何相同，固定點受力也相同（p.64–65）。</p>
+<p>差別在各股繩怎麼分攤（負載 1 kN，p.66）：</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="三種系統各股張力"><table><thead><tr><th scope="col">系統</th><th scope="col">地面側那股</th><th scope="col">往上兩股</th><th scope="col">說明</th></tr></thead><tbody>
+<tr><td>拉緊軌道繩</td><td>0.67 kN</td><td>0.67 與 0.73 kN</td><td>0.73 = 1.40 - 0.67，由第三股補足</td></tr>
+<tr><td>skate block</td><td>0.67 kN</td><td>理論上各 0.67 kN</td><td>由 1.40 kN 平分則為 0.70 kN，相差不到 5%</td></tr>
+</tbody></table></div>
+<p>這個 5% 以內的差異，作者歸因於滑輪摩擦、繩重與量測誤差。</p>
+<h3>落地點怎麼算</h3>
+<p>設地面側繩與水平夾角 α、上方繩與水平夾角 β。同一條繩張力相同，上方有兩股，所以 T2 = 2 × T1；水平分力又必須相等（p.67–68）：</p>
+<p class="formula">cos α ÷ cos β = 2</p>
+<p>這個關係決定負載移動的路徑。落到地面時 α = 0，cos β = 0.5，β = 60°，落地水平距離 = 高度 ÷ tan 60° ≈ 0.577 × 高度。也就是在忽略摩擦與繩重時，不論地面固定點設在哪裡，負載都不會落在比高度 57.7% 更遠的地方（p.68）。</p>
+<p>若計入滑輪摩擦，作者取由負載端起各股相對張力 1、0.9、約 0.85，得 T2 = 2.235 × T1（驗算：(1 + 0.9) ÷ 0.85 = 2.235），β = 63.4°，落地距離約 0.50 × 高度。原書實務說法：約為結構高度的一半（p.68）。</p>
+<figure class="diagram"><svg viewBox="0 0 720 385" role="img" aria-label="skate block 幾何示意：負載受地面側拉力 T1、上方兩股合力 T2 與重量 W；無摩擦時落地點距塔腳不超過高度的 0.577 倍">
+<defs><marker id="skate-block-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b75c2d"/></marker></defs>
+<line x1="35" y1="330" x2="470" y2="330" stroke="#8a9a88" stroke-width="3"/>
+<line x1="387" y1="40" x2="387" y2="330" stroke="#8a9a88" stroke-width="3"/>
+<line x1="387" y1="40" x2="219.6" y2="330" stroke="#8a9a88" stroke-width="2.5" stroke-dasharray="8 6"/>
+<line x1="60" y1="330" x2="319.8" y2="180" stroke="#214e3b" stroke-width="3.5"/>
+<line x1="315" y1="178" x2="382" y2="38" stroke="#214e3b" stroke-width="2.5"/>
+<line x1="325" y1="182" x2="392" y2="42" stroke="#214e3b" stroke-width="2.5"/>
+<line x1="319.8" y1="180" x2="266.8" y2="210.6" stroke="#b75c2d" stroke-width="4" marker-end="url(#skate-block-arr)"/>
+<line x1="319.8" y1="180" x2="373" y2="69" stroke="#b75c2d" stroke-width="4" marker-end="url(#skate-block-arr)"/>
+<line x1="319.8" y1="180" x2="319.8" y2="260" stroke="#b75c2d" stroke-width="4" marker-end="url(#skate-block-arr)"/>
+<line x1="319.8" y1="180" x2="368" y2="180" stroke="#8a9a88" stroke-width="2.5"/>
+<path d="M112,330 A52,52 0 0 0 105,304" fill="none" stroke="#253b35" stroke-width="2.5"/>
+<path d="M349.8,180 A30,30 0 0 0 332.8,153" fill="none" stroke="#253b35" stroke-width="2.5"/>
+<circle cx="319.8" cy="180" r="7" fill="#214e3b"/><circle cx="387" cy="40" r="8" fill="#214e3b"/><circle cx="60" cy="330" r="8" fill="#214e3b"/>
+<g fill="#253b35" font-size="18">
+<text x="250" y="188">T1</text>
+<text x="410" y="110">T2 = 2 × T1</text>
+<text x="330" y="265">W</text>
+<text x="125" y="320">α</text>
+<text x="352" y="166">β</text>
+<text x="402" y="235">高度 H</text>
+<text x="402" y="44">上固定點</text>
+<text x="35" y="360">地面固定點</text>
+<text x="175" y="360">落地點（β = 60°）</text>
+<text x="360" y="360">距塔腳 0.577 H（無摩擦）</text>
+</g>
+</svg><figcaption>自繪示意：實線為途中某一位置（α 取 30°），虛線為理想落地時的上方繩。</figcaption></figure>
+<p class="note">注意：0.67、1.40 kN 只是原書照片那一個位置的比例，換位置就不同。上方固定點在該例承受負載的 1.4 倍。</p>
+<div class="quick"><strong>訓練討論</strong><ul><li>塔高已知時，用「約一半高度」估出的落地點，現場淨空是否足夠？</li><li>為什麼移動地面固定點，也無法讓負載落到 57.7% 高度以外？</li></ul></div>
+<p class="src"><small>原書 p.63–68（PDF 第 67–72 頁）</small></p>
+</section>
+
+<section id="mechanical-advantage" data-title="機械利益與 T 法">
+<h2>機械利益（mechanical advantage, MA）與 T 法</h2>
+<p class="lead">省力是用拉更長的距離換來的。理想值用 T 法數，但加上摩擦後的實際效果可能少掉一大截。</p>
+<h3>槓桿與滑輪</h3>
+<p>MA 是負載與施力的比。負載 1 kN 時，原書圖例的第一類槓桿施力 1 kN（1:1）、第二類 0.5 kN（2:1）、第三類 2 kN（1:2）。功（work）= 力 × 位移，所以施力變小時，移動距離就變長。靜止的滑輪系統可以看成同樣的三類槓桿（p.69–70）。</p>
+<h3>上固定點受多少力</h3>
+<p>攀登者重 1 kN 靜止吊掛，繩子另一端不論綁在自己身上、用確保器或用手抓住，都是兩股各 0.5 kN，固定點合計 1 kN（p.71）。改由地面確保者拉住 100 kg 的攀登者時，確保端也必須有約 1 kN 張力，固定點承受 100 + 100 = 200 kg，約 2 kN（p.72）。</p>
+<h3>T 法（T-method）</h3>
+<ul>
+<li>從施力端開始，設拉力為 1T。</li>
+<li>同一條連續繩、中間沒有掛接物，張力處處相同。</li>
+<li>繩子轉向處（滑輪），滑輪要抵住進、出兩股：T + T = 2T。</li>
+<li>有東西掛接在繩上（抓繩器等），兩邊張力相加。</li>
+<li>最後到達負載的 T 數就是理想機械利益（IMA）（p.73）。</li>
+</ul>
+<figure class="diagram"><svg viewBox="0 0 720 385" role="img" aria-label="3 比 1 拖拉系統的 T 法：施力端 1T，活動滑輪 2T，抓繩處相加得 3T">
+<defs><marker id="mechanical-advantage-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b75c2d"/></marker></defs>
+<rect x="260" y="15" width="80" height="20" fill="#8a9a88"/>
+<line x1="300" y1="35" x2="300" y2="70" stroke="#8a9a88" stroke-width="4"/>
+<path d="M278,330 V70 A22,22 0 0 1 322,70 V240 A22,22 0 0 0 366,240 V95" fill="none" stroke="#214e3b" stroke-width="4"/>
+<circle cx="300" cy="70" r="16" fill="none" stroke="#214e3b" stroke-width="3"/>
+<circle cx="344" cy="240" r="16" fill="none" stroke="#214e3b" stroke-width="3"/>
+<line x1="344" y1="240" x2="282" y2="295" stroke="#8a9a88" stroke-width="4"/>
+<rect x="270" y="285" width="16" height="24" fill="#b75c2d"/>
+<line x1="366" y1="95" x2="366" y2="48" stroke="#b75c2d" stroke-width="4" marker-end="url(#mechanical-advantage-arr)"/>
+<rect x="248" y="330" width="60" height="34" fill="#214e3b"/>
+<g fill="#253b35" font-size="18">
+<text x="380" y="65">手拉 1T</text>
+<text x="246" y="165">1T</text>
+<text x="330" y="165">1T</text>
+<text x="376" y="165">1T</text>
+<text x="330" y="300">2T</text>
+<text x="240" y="325">3T</text>
+<text x="318" y="355">負載</text>
+<text x="440" y="100">1. 手拉端 1T，同一條繩都是 1T</text>
+<text x="440" y="240">2. 活動滑輪：兩股合計 2T</text>
+<text x="440" y="300">3. 抓繩處：2T + 1T = 3T</text>
+</g>
+</svg><figcaption>自繪示意：3:1 系統的數法（未計摩擦）。</figcaption></figure>
+<h3>兩個示範</h3>
+<p><strong>原書 3:1 例：</strong>手拉 1T、滑輪 2T、抓繩器處 2T + 1T = 3T，IMA 為 3:1。撐住 100 kg（約 1 kN）只需 33.3 kgf，約 0.33 kN（p.73）。</p>
+<p><strong>原書 2:1 例：</strong>繩一端綁上固定點，往下繞過負載上的滑輪，再往上到手。兩股各 1T，滑輪把它們相加成 2T。負載 50 kg 時每股 25 kgf，約 0.25 kN（系統與 2:1 見 p.75；每股數值由 T 法算出）。</p>
+<p>原書另示範 p.75 的其他靜態系統：兩種 1:1、另一種 2:1、3:1 與 4:1。p.76–77 是求 IMA 與各股張力的練習題，沒有附答案；練習時照上面步驟逐股標 T 即可。另要分清固定點受力：原書 p.74 上排圖例的固定點約 1 kN，下排每個環形錨栓約 0.5 kN。</p>
+<h3>理想、理論、實際</h3>
+<ul>
+<li><strong>理想機械利益 IMA：</strong>滑輪效率 100%、邊緣與鉤環（carabiner）無摩擦。</li>
+<li><strong>理論機械利益 TMA：</strong>把各元件與轉向的摩擦損失估進去計算。</li>
+<li><strong>實際機械利益 AMA：</strong>只能在操作中量測；作者認為仔細估算時應與 TMA 相當接近（p.78）。</li>
+</ul>
+<p>原書假設鉤環損失 50%、滑輪損失 5%、忽略角度，負載 100 kg 的 3:1 結果（p.78 圖中數值）：</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="3 比 1 系統不同配置的理論機械利益"><table><thead><tr><th scope="col">上固定點轉向</th><th scope="col">抓繩器處轉向</th><th scope="col">手拉力</th><th scope="col">TMA</th></tr></thead><tbody>
+<tr><td>鉤環</td><td>鉤環</td><td>57.1 kgf（約 0.57 kN）</td><td>1.8:1</td></tr>
+<tr><td>滑輪</td><td>鉤環</td><td>50.6 kgf（約 0.51 kN）</td><td>2:1</td></tr>
+<tr><td>鉤環</td><td>滑輪</td><td>41.2 kgf（約 0.41 kN）</td><td>2.4:1</td></tr>
+<tr><td>滑輪</td><td>滑輪</td><td>35.1 kgf（約 0.35 kN）</td><td>2.8:1</td></tr>
+</tbody></table></div>
+<p>由表可見，只有一個滑輪時，放在抓繩器處（靠近施力端）的結果較好。同一張圖中各種 5:1 配置的 TMA 從 2.5:1 到 4.7:1，有的 5:1 實際上還不如 3:1（p.78）。</p>
+<p class="note">限制：50% 與 5% 是原書的假設值，不是任何特定器材的保證值。</p>
+<div class="quick"><strong>訓練討論</strong><ul><li>手邊只有一個滑輪時，3:1 系統要裝在哪裡？依據是哪一列？</li><li>地面確保與自我下放，上固定點受力差多少？</li></ul></div>
+<p class="src"><small>原書 p.69–78（PDF 第 73–82 頁）</small></p>
+</section>
+
+<section id="friction" data-title="摩擦、絞盤效應與滑輪效率">
+<h2>摩擦、絞盤（capstan）效應與滑輪效率</h2>
+<p class="lead">繩子繞過固定不轉的彎面時，摩擦隨接觸角度呈指數增加：下放時幫忙，上拉時扯後腿。</p>
+<h3>平面摩擦</h3>
+<p>摩擦係數（coefficient of friction）µ = 推動物體所需的力 ÷ 物體重量，沒有單位。例如 500 N ÷ 1000 N = 0.5。原書引用的例值：鋼對鐵氟龍 0.04、鋼對聚乙烯 0.2、木對混凝土 0.62、固體對橡膠 1.0–4.0。起動與持續移動所需的力通常不同（p.79）。</p>
+<p>在原書的理想假設下，接觸面積與擺放方向不影響推力。48 kg 尼龍塊在平滑混凝土上（µ = 0.44）：F = 0.44 × 48 × 9.81 ≈ 207 N，約 0.21 kN（p.80–81）。</p>
+<h3>彎面與絞盤公式</h3>
+<p>繩子繞彎還有內外側伸縮、壓扁、繞圈勒緊等因素。原書引用常見經驗法則：彎曲半徑至少繩徑的 4 倍時，前兩項可忽略；並說高效率滑輪的輪徑（直徑）多半至少 44 mm（配 11 mm 繩）（p.82）。</p>
+<p class="note">原書此處前後不一致：11 mm × 4 = 44 mm，若 4 倍指的是半徑，直徑應為 88 mm。請勿單憑這句判定器材是否合格。</p>
+<p class="formula">受力大的一端 ÷ 受力小的一端 = e<sup>µφ</sup></p>
+<p>e 約 2.71828；φ 是接觸角，用弧度（180° = π）；前提是彎面不轉動。原書公式寫作 T2/T1（T2 為負載端），對應的是下放；上拉時手拉端 T1 較大（p.83–84）。</p>
+<p><strong>原書算例</strong>（尼龍繩過鍍鋅鋼管，假設 µ = 0.2，φ = π，負載 100 kg，g 取 9.8）：e<sup>0.2×3.14159</sup> = 1.874，負載重 980 N = 0.98 kN（p.83–84）。</p>
+<ul>
+<li>下放：0.98 ÷ 1.874 ≈ 0.52 kN（522.9 N，像 53.4 kg）。</li>
+<li>上拉：0.98 × 1.874 ≈ 1.84 kN（1,837 N，像 187 kg）。</li>
+</ul>
+<figure class="diagram"><svg viewBox="0 0 720 340" role="img" aria-label="100 公斤負載繞固定圓管 180 度：上拉需約 1.84 kN，下放只需約 0.52 kN">
+<defs><marker id="friction-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b75c2d"/></marker></defs>
+<g fill="none" stroke="#8a9a88" stroke-width="4"><circle cx="180" cy="110" r="54"/><circle cx="540" cy="110" r="54"/></g>
+<g fill="none" stroke="#214e3b" stroke-width="4"><path d="M120,230 V110 A60,60 0 0 1 240,110 V250"/><path d="M480,230 V110 A60,60 0 0 1 600,110 V250"/></g>
+<line x1="120" y1="195" x2="120" y2="260" stroke="#b75c2d" stroke-width="4" marker-end="url(#friction-arr)"/>
+<line x1="480" y1="195" x2="480" y2="260" stroke="#b75c2d" stroke-width="4" marker-end="url(#friction-arr)"/>
+<g fill="#214e3b"><rect x="216" y="250" width="48" height="36"/><rect x="576" y="250" width="48" height="36"/></g>
+<g fill="#253b35" font-size="18" text-anchor="middle">
+<text x="180" y="28">上拉 100 kg</text>
+<text x="540" y="28">下放 100 kg</text>
+<text x="180" y="116">φ = 180°</text>
+<text x="540" y="116">φ = 180°</text>
+<text x="62" y="180">T1</text><text x="62" y="205">1.84 kN</text>
+<text x="420" y="180">T1</text><text x="420" y="205">0.52 kN</text>
+<text x="295" y="180">T2</text><text x="295" y="205">0.98 kN</text>
+<text x="655" y="180">T2</text><text x="655" y="205">0.98 kN</text>
+<text x="240" y="312">負載</text><text x="600" y="312">負載</text>
+</g>
+</svg><figcaption>自繪示意：µ = 0.2 的原書算例。</figcaption></figure>
+<h3>自己量 µ</h3>
+<p>用一個荷重計（load cell）裝在邊緣上方，以同一質量分別量上拉張力與下放張力，不必知道確切重量（p.85–86）：</p>
+<p class="formula">µ = ln(上拉張力 ÷ 下放張力) ÷ (2φ)</p>
+<p>實測例：11.1 mm Sterling HTP、90° 繞 60 mm 鋁管、75 kg。約 90 kgf 離地，持續上拉約 92 kgf，起動瞬間最高到 96 kgf，停住時約 80 kgf，下放約 53 kgf。µ = ln(92 ÷ 53) ÷ π = 0.5515 ÷ 3.14159 ≈ 0.175（p.87）。</p>
+<h3>繞圈數（µ = 0.175，下放 100 kg）</h3>
+<div class="tablewrap" tabindex="0" role="region" aria-label="繞圈數與下放所需張力"><table><thead><tr><th scope="col">圈數（角度）</th><th scope="col">倍率</th><th scope="col">下放端需拉住</th></tr></thead><tbody>
+<tr><td>1/4（90°）</td><td>1.32</td><td>75.97 kgf（約 0.76 kN）</td></tr>
+<tr><td>1/2（180°）</td><td>1.73</td><td>57.71 kgf（約 0.58 kN）</td></tr>
+<tr><td>1</td><td>3.00</td><td>33.30 kgf（約 0.33 kN）</td></tr>
+<tr><td>2</td><td>9.02</td><td>11.09 kgf（約 0.11 kN）</td></tr>
+<tr><td>3</td><td>27.08</td><td>3.69 kgf（約 0.04 kN）</td></tr>
+<tr><td>4</td><td>81.31</td><td>1.23 kgf（約 0.01 kN）</td></tr>
+<tr><td>5</td><td>244.15</td><td>0.41 kgf</td></tr>
+<tr><td>6</td><td>733.15</td><td>0.14 kgf</td></tr>
+</tbody></table></div>
+<p>作者說繞 4 圈可省力「將近 100 倍」，並推測無張力繫結（tensionless hitch）繞 4 圈的經驗法則由此而來；但表中數字是約 81 倍（p.88）。</p>
+<h3>其他實測（75 kg，張力單位 kgf）</h3>
+<div class="tablewrap" tabindex="0" role="region" aria-label="不同繩索與接觸面的摩擦係數實測"><table><thead><tr><th scope="col">繩索</th><th scope="col">接觸物</th><th scope="col">角度</th><th scope="col">上拉</th><th scope="col">下放</th><th scope="col">µ</th></tr></thead><tbody>
+<tr><td>Edelrid SS</td><td>60 mm 陽極處理鋁</td><td>180°</td><td>87</td><td>36</td><td>0.14</td></tr>
+<tr><td>Sterling HTP</td><td>60 mm 陽極處理鋁</td><td>90°</td><td>92</td><td>53</td><td>0.18</td></tr>
+<tr><td>Sterling HTP</td><td>50 mm 鋁</td><td>90°</td><td>98</td><td>50</td><td>0.21</td></tr>
+<tr><td>Sterling HTP</td><td>43 mm 鍍鋅管</td><td>90°</td><td>103</td><td>47</td><td>0.25</td></tr>
+<tr><td>Edelrid SS</td><td>12 mm 鋼</td><td>180°</td><td>140</td><td>31</td><td>0.24</td></tr>
+<tr><td>Edelrid SS</td><td>4×2 木料（平放）</td><td>180°</td><td>179</td><td>17</td><td>0.37</td></tr>
+<tr><td>Edelrid SS</td><td>混凝土</td><td>90°</td><td>135</td><td>34</td><td>0.44</td></tr>
+</tbody></table></div>
+<h3>止回裝置（PCD）與滑輪效率</h3>
+<p>把下降器當拖拉系統末端的止回滑輪時，作者量出繩子在裝置內的總轉角，假設 µ = 0.2 推算倍率：Petzl Stop 376° 為 3.715、GriGri2 208° 為 2.067、I'D 260° 為 2.478。也就是用 I'D 當上方滑輪吊 1 kN，要出 2.478 kN。作者的適用性排序為 GriGri2、I'D、Stop，前提是這種用法在原廠規定用途內（p.89–90）。</p>
+<p>1:1 上方滑輪吊 1 kN 的實測拉力（p.90）：</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="各種滑輪與器材吊起 1 kN 所需拉力"><table><thead><tr><th scope="col">器材</th><th scope="col">所需拉力</th></tr></thead><tbody>
+<tr><td>CMC MPD</td><td>1.07 kN</td></tr>
+<tr><td>Rock Exotica Omni Block 1.5</td><td>1.10 kN</td></tr>
+<tr><td>Petzl P50</td><td>1.12 kN</td></tr>
+<tr><td>Petzl Micro Traxion</td><td>1.14 kN</td></tr>
+<tr><td>Petzl Mini（原文 mini pmp）</td><td>1.15 kN</td></tr>
+<tr><td>BD 滑輪</td><td>1.16 kN</td></tr>
+<tr><td>CMI 滑輪／Petzl 橘色塑膠滑輪配 O 形鉤環</td><td>1.25 kN</td></tr>
+<tr><td>Petzl Mini Traxion</td><td>1.35 kN</td></tr>
+<tr><td>單一鉤環／雙鉤環</td><td>1.69／1.86 kN</td></tr>
+<tr><td>Petzl GriGri2／GriGri1</td><td>2.21／2.23 kN</td></tr>
+<tr><td>Petzl I'D</td><td>2.65 kN</td></tr>
+</tbody></table></div>
+<p>I'D 與 GriGri2 的推算值和實測值相當接近。</p>
+<h3>混凝土直角邊緣</h3>
+<p>繩子水平架設再翻過 90° 邊緣，靜態使用沒有問題；一旦拖拉或下放，實測（尼龍繩、75 kg：上拉 135、下放 34 kgf，即約 1.35 與 0.34 kN）顯示邊緣約等於一個 2:1，下放時幫忙、上拉時阻礙。再加上非滑輪式 PCD 時，原書圖例的 3:1 系統 TMA 只剩 1:1（p.91）。</p>
+<p class="note">限制：所有 µ 與效率值都是特定繩索、器材與表面的個別測試結果；p.89–90 的轉角推算用的是假設值 µ = 0.2。</p>
+<div class="quick"><strong>訓練討論</strong><ul><li>我們的吊升路線有幾處固定彎面？哪些可改成滑輪或墊高離開邊緣？</li><li>同一個邊緣，下放感覺輕鬆，改上拉時要預期多大的變化？</li></ul></div>
+<p class="src"><small>原書 p.79–91（PDF 第 83–95 頁）</small></p>
+</section>
+<section id="torque" data-title="拉力、壓力與力矩">
+<h2>拉力、壓力與力矩（torque）</h2>
+<p class="lead">繩子只能受拉，硬桿可以受拉也可以受壓。要算單桿架（gin pole）的拉索受多少力，先把每股力拆成「沿桿身」和「垂直桿身」兩部分。</p>
+<h3>拉力與壓力</h3>
+<p>沿著構件長度方向的力有兩種：拉出來的是拉力（tension），推出來的是壓力（compression）。鋁管這類硬桿兩種都能承受，可以吊掛重物，也可以當支柱頂住重物；11 mm 繩索這類柔性材料只有受拉時有用。若構件的截面、密度、材質全長一致，而且只在兩端與其他東西接觸，可以假設整段的拉力或壓力都相同（p.92）。</p>
+<h3>拉索桅杆的例子</h3>
+<p>直立桅杆本身受壓，理論上拉索（guy）只需抵抗風造成的側向力。桅杆很高時可能還要加中段拉索，因為中段輕微的橫移就可能引發受壓破壞。原書用空鋁罐比喻：人可以站在罐上保持平衡，但只要側面被敲一下，整個罐子就很快壓垮。桅杆設計還要考慮自重、掛載設備、雨雪冰重、維修人員與器材、各高度不同的風力，以及拉索與桅杆的共振（p.92–93）。</p>
+<h3>力矩是什麼</h3>
+<p>把外力拆成平行桿身（造成拉或壓）與垂直桿身（造成剪力）兩部分。桿腳固定時，垂直的部分合起來就是讓桿子繞桿腳轉的力矩。單位是牛頓公尺（Nm）：在距離支點 1 m 處施加 1 N，就是 1 Nm（p.93）。</p>
+<h3>算例：100 kg 吊在單桿架頂端</h3>
+<p>原書的配置：桿腳是固定的轉軸，圖上標示桿身與地面約 54°、後拉索與地面約 27°，桿頂垂直吊著 100 kg。荷重想讓桿子順時針倒下，只有後拉索拉住它，所以兩者垂直桿身的分力必須大小相等、方向相反（p.94–95）。</p>
+<p class="formula">荷重的轉動分力 = 100 × sin 36.51° = 100 × 0.595 = 59.5 kgf（約 0.58 kN）</p>
+<p class="formula">後拉索張力 = 59.5 ÷ sin 26.8° = 59.5 ÷ 0.45 = 132 kgf（約 1.29 kN）</p>
+<p>也就是掛約 0.98 kN 的重物，後拉索要出約 1.29 kN。荷重另有約 80 kgf（約 0.78 kN）沿桿身向下壓；後拉索的張力同樣有一部分壓在桿上，原書圖上標為 118 kg（約 1.16 kN）（p.94）。</p>
+<figure class="diagram">
+<svg viewBox="0 0 720 400" role="img" aria-label="單桿架吊重示意：荷重與後拉索垂直桿身的分力各 59.5 公斤力，方向相反">
+<defs><marker id="torque-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b75c2d"/></marker></defs>
+<line x1="90" y1="350" x2="680" y2="350" stroke="#8a9a88" stroke-width="2.5"/>
+<line x1="430" y1="350" x2="608" y2="109" stroke="#214e3b" stroke-width="10"/>
+<line x1="135" y1="350" x2="608" y2="109" stroke="#214e3b" stroke-width="3"/>
+<line x1="608" y1="109" x2="608" y2="290" stroke="#214e3b" stroke-width="3"/>
+<rect x="573" y="290" width="70" height="34" fill="none" stroke="#214e3b" stroke-width="3"/>
+<text x="608" y="313" text-anchor="middle" font-size="18" fill="#253b35">100 kg</text>
+<line x1="608" y1="109" x2="670" y2="155" stroke="#b75c2d" stroke-width="4" marker-end="url(#torque-arr)"/>
+<line x1="608" y1="109" x2="546" y2="63" stroke="#b75c2d" stroke-width="4" marker-end="url(#torque-arr)"/>
+<text x="628" y="190" font-size="18" fill="#253b35">59.5 kgf</text>
+<text x="536" y="56" text-anchor="end" font-size="18" fill="#253b35">59.5 kgf</text>
+<text x="140" y="228" font-size="18" fill="#253b35">後拉索 132 kgf</text>
+<text x="488" y="252" text-anchor="end" font-size="18" fill="#253b35">單桿架</text>
+<path d="M480 350 A50 50 0 0 0 460 310" fill="none" stroke="#8a9a88" stroke-width="2.5"/>
+<text x="486" y="330" font-size="18" fill="#253b35">54°</text>
+<path d="M215 350 A80 80 0 0 0 206 314" fill="none" stroke="#8a9a88" stroke-width="2.5"/>
+<text x="224" y="340" font-size="18" fill="#253b35">27°</text>
+<text x="430" y="380" text-anchor="middle" font-size="18" fill="#253b35">桿腳支點</text>
+<text x="135" y="380" text-anchor="middle" font-size="18" fill="#253b35">後固定點</text>
+</svg>
+<figcaption>自繪示意：兩個橘色分力都垂直桿身，大小相等、方向相反，桿子才不會轉動。</figcaption>
+</figure>
+<p class="note">限制／注意：算式用的 36.51° 與 26.8° 是原書數值，圖上標示則取整為 36° 與 27°，直接用整數角度重算會略有差異。kN 是本整理以 1 kgf = 9.81 N 換算。</p>
+<div class="quick"><strong>訓練討論</strong><ul>
+<li>為什麼掛 100 kg，後拉索的張力卻超過 100 kgf？</li>
+<li>這個配置裡，哪些力在壓桿子，哪些力想讓桿子轉動？</li>
+<li>桿身中段若被東西側向頂到，和空鋁罐的比喻有什麼關係？</li>
+</ul></div>
+<p class="src"><small>原書 p.92–95（PDF 第 96–99 頁）</small></p>
+</section>
+
+<section id="tripods" data-title="三腳架：合力落在哪裡才穩">
+<h2>三腳架（tripod）：合力（resultant）落在哪裡才穩</h2>
+<p class="lead">架頂受到的合力指向支撐範圍內才穩。絞盤裝在架子上、改用倍力系統或移動架子，都會改變合力方向。</p>
+<h3>兩種用途不一樣</h3>
+<p>局限空間三腳架架在洞口正上方，架頂鉸接、架腳用限位繩防止張開，這種配置不需要拉索或固定點。它要讓垂直吊掛的人整個離開洞口，所以通常高於 2 m，原書定位為「管理荷重」的工具（p.96）。</p>
+<p>繩索技術救援的高支點，荷重常在支撐範圍（footprint，各腳著地點連起來的範圍）之外，上到崖頂才移回內側。原書認為它的主要任務是「管理摩擦」，把荷重移過邊緣的好處是其次（p.97）。</p>
+<h3>邊緣摩擦有多大</h3>
+<p>繩子在岩石或混凝土邊緣轉 90 度，約等於 1:2 的機械不利。標準救援荷重 272 kg（600 lb）若不處理邊緣摩擦，拉力可能變成兩倍，超過許多器材的安全工作負荷（SWL）（p.97）。</p>
+<p class="formula">272 × 2 = 544 kgf（約 5.34 kN）</p>
+<p class="note">原書這裡寫 5.44 kN／1,200 lbf。兩個數字不一致：1,200 lbf 約 5.34 kN，5.44 kN 則相當於用 1 kgf = 10 N 概算。</p>
+<p>既然主要目的是減少摩擦，高支點只要把滑輪撐到略高於邊緣即可，很多時候一個高效率滾輪護墊就夠。沒有三腳架也能在崖邊管理荷重，需要練習和幾個人手（p.97）。</p>
+<h3>合力怎麼看</h3>
+<p>合力是所有外部連接加在架頂的淨力。繩子從荷重上來、經架頂滑輪、回到拉繩隊時，合力沿兩股繩夾角的平分線；要穩定，它應指向地面上支撐範圍內部深處（p.97）。合力跑到範圍外不是不行，但必須事先料到，並加受拉或受壓的構件抵抗（p.98）。</p>
+<p>原書提醒，作業九成時間合力可能很明確，另外一成可能出現變化：刻意讓架子前後俯仰（luffing）或左右擺轉（slewing）、外加繩索把荷重拉離主線、人員直接推拉荷重（尤其過邊緣時）、作業中途改路線、單位做法逐步改變卻沒有外部檢視、加裝動力絞盤（p.98）。</p>
+<h3>六題測驗的判斷原則</h3>
+<p>原書用六張圖問合力方向。下表改用文字描述情境；百分比是 2015 年約 1,200 份線上作答的答對率（p.99–102）。</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="六種三腳架情境的合力方向與線上答對率"><table><thead><tr><th scope="col">題</th><th scope="col">架子與荷重</th><th scope="col">拉繩方式</th><th scope="col">正確的合力方向</th><th scope="col">答對率</th></tr></thead><tbody>
+<tr><td>1</td><td>直立，荷重在洞口垂直吊</td><td>經架頂滑輪，人在側邊拉</td><td>兩股繩的角平分線</td><td>77%</td></tr>
+<tr><td>2</td><td>同第 1 題</td><td>絞盤裝在架腳上收繩</td><td>垂直向下，沿荷重繩</td><td>18%</td></tr>
+<tr><td>3</td><td>同第 1 題</td><td>4:1 倍力，一股拉向側邊的人</td><td>略偏向拉繩者，但比角平分線接近垂直</td><td>45%</td></tr>
+<tr><td>4</td><td>架子傾斜，荷重在支撐範圍外</td><td>經架頂滑輪，人在另一側拉</td><td>兩股繩的角平分線</td><td>86%</td></tr>
+<tr><td>5</td><td>同第 4 題</td><td>絞盤裝在架腳上收繩</td><td>沿通往荷重的繩</td><td>16%</td></tr>
+<tr><td>6</td><td>同第 4 題</td><td>2:1 倍力，一股拉向另一側的人</td><td>介於角平分線與荷重繩之間</td><td>59%</td></tr>
+</tbody></table></div>
+<p>作者的觀察：大家多半知道有合力這回事，但常以為架頂那顆滑輪就決定了合力；對架上絞盤帶來的改變缺乏認識，作者認為這很危險（p.102）。</p>
+<p>依「只算外部連接」的定義，可以這樣理解：絞盤固定在架子上時，絞盤到架頂那段繩兩端都在架子上，不能當成往外拉的繩；倍力系統則要看有幾股繩往荷重、幾股往拉繩者。這段解釋是依定義整理，原書只公布答案與上述觀察。</p>
+<figure class="diagram">
+<svg viewBox="0 0 720 360" role="img" aria-label="同一個傾斜支架，繩經滑輪拉回時合力在支撐範圍內，絞盤裝在架腳時合力跑到範圍外">
+<defs><marker id="tripods-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b75c2d"/></marker></defs>
+<text x="160" y="32" text-anchor="middle" font-size="19" fill="#253b35">繩經滑輪拉回</text>
+<path d="M20 300H250V350" fill="none" stroke="#8a9a88" stroke-width="2.5"/>
+<path d="M60 300L200 80L230 300" fill="none" stroke="#214e3b" stroke-width="4"/>
+<path d="M21 145L200 80L265 193" fill="none" stroke="#214e3b" stroke-width="2.5"/>
+<rect x="240" y="193" width="50" height="28" fill="#ffffff" stroke="#214e3b" stroke-width="2.5"/>
+<text x="265" y="213" text-anchor="middle" font-size="17" fill="#253b35">荷重</text>
+<line x1="200" y1="80" x2="120" y2="300" stroke="#b75c2d" stroke-width="4" marker-end="url(#tripods-arr)"/>
+<text x="158" y="245" font-size="18" fill="#253b35">合力</text>
+<text x="20" y="172" font-size="17" fill="#253b35">往拉繩者</text>
+<line x1="60" y1="313" x2="230" y2="313" stroke="#8a9a88" stroke-width="4"/>
+<text x="145" y="340" text-anchor="middle" font-size="17" fill="#253b35">支撐範圍</text>
+<text x="520" y="32" text-anchor="middle" font-size="19" fill="#253b35">絞盤裝在架腳上</text>
+<path d="M380 300H610V350" fill="none" stroke="#8a9a88" stroke-width="2.5"/>
+<path d="M420 300L560 80L590 300" fill="none" stroke="#214e3b" stroke-width="4"/>
+<path d="M490 190L560 80L625 193" fill="none" stroke="#214e3b" stroke-width="2.5"/>
+<path d="M490 190Q440 215 385 175" fill="none" stroke="#214e3b" stroke-width="2.5"/>
+<rect x="476" y="177" width="28" height="26" fill="#214e3b"/>
+<text x="455" y="170" text-anchor="middle" font-size="17" fill="#253b35">絞盤</text>
+<rect x="600" y="193" width="50" height="28" fill="#ffffff" stroke="#214e3b" stroke-width="2.5"/>
+<text x="625" y="213" text-anchor="middle" font-size="17" fill="#253b35">荷重</text>
+<line x1="560" y1="80" x2="606" y2="160" stroke="#b75c2d" stroke-width="5"/>
+<line x1="641" y1="221" x2="687" y2="300" stroke="#b75c2d" stroke-width="4" stroke-dasharray="9 6" marker-end="url(#tripods-arr)"/>
+<text x="669" y="245" font-size="18" fill="#253b35">合力</text>
+<line x1="420" y1="313" x2="590" y2="313" stroke="#8a9a88" stroke-width="4"/>
+<text x="505" y="340" text-anchor="middle" font-size="17" fill="#253b35">支撐範圍</text>
+</svg>
+<figcaption>自繪示意（側面簡化）：架子與荷重位置相同，只改收繩方式。實際落點取決於現場角度。</figcaption>
+</figure>
+<h3>高支點要多高</h3>
+<p>邊緣陡直時，高效率滾輪護墊就夠；邊緣越圓弧，高支點的位置與高度越要仔細考慮。越高代表器材越多、越重、越難穩住（p.103）。</p>
+<p>讓陪同人員連同擔架（litter）整個飄上來、移入、放到安全地面，通常需要滑輪離地至少 1.8 m。原書指出擔架底到上方繫結繩結頂端最小可做到 0.65 m，加上讓陪同人員脫離系統（至少在最後過邊緣時），就能改用矮很多的高支點：較輕、易攜帶、易穩定，仍能減少大量邊緣摩擦，也足以把水平擔架移入。作者認為許多隊伍依賴不必要的高架，翻倒得太頻繁，短單桿架可以兼顧輕便與穩定（p.103）。</p>
+<div class="quick"><strong>訓練討論</strong><ul>
+<li>我們的架子換成架上絞盤收繩時，合力方向會怎麼變？</li>
+<li>整個作業流程中，哪個階段的合力最可能跑出支撐範圍？</li>
+<li>這次任務高支點的目的是管理荷重，還是管理摩擦？需要多高？</li>
+</ul></div>
+<p class="src"><small>原書 p.96–103（PDF 第 100–107 頁）</small></p>
+</section>
+
+<section id="gin-poles" data-title="單桿架（gin pole）與拉索">
+<h2>單桿架（gin pole）與拉索</h2>
+<p class="lead">單桿架要靠至少三條拉索才站得住。桿身越接近滑輪合力方向，拉索越輕鬆；桿子太直，前拉索的張力可能比主繩還大。</p>
+<h3>作者主張的取捨</h3>
+<p>單桿架迫使人員比用自立式三腳架想得更多；作者認為三腳架翻倒頻率偏高，多花心思不是壞事，單桿架也比較不會讓人誤以為已經穩了（p.104）。</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="原書列出的器材重量比較"><table><thead><tr><th scope="col">項目</th><th scope="col">原書數字</th></tr></thead><tbody>
+<tr><td>50 m、6 mm、19 kN 細繩（含小袋）</td><td>1.2 kg</td></tr>
+<tr><td>50 m、11 mm、30 kN 繩索（典型值）</td><td>5 kg</td></tr>
+<tr><td>原書示範的短單桿架</td><td>1.2 kg</td></tr>
+<tr><td>多數三腳架</td><td>超過 40 kg</td></tr>
+</tbody></table></div>
+<p>原書認為 50 m 這種細繩在多數情況足以完成全部固定與拉索。短單桿架也逼人把架設的每個細節做得更精簡，特別是擔架吊帶（bridle）（p.104）。</p>
+<h3>力怎麼走</h3>
+<p>主繩經滑輪抬高後，滑輪受到進、出兩股張力的向量和，就是合力。合力正對桿身時，全部由桿的壓力承擔，拉索幾乎不受力（p.107）。</p>
+<p>桿子立得太直時，桿的壓力和合力方向不一致，差額要由前拉索（或前側拉索構成的平面）補上。原書圖例中，前拉索張力比主繩張力大約多 25%（p.109）。</p>
+<p class="formula">主繩 1 kN → 前拉索約 1.25 kN（僅限原書圖例的角度）</p>
+<h3>穩定判斷：比兩個角</h3>
+<p>比較「合力與桿身的夾角（R-P）」和另一側「桿身與拉索的夾角（P-G）」。<strong>P-G 必須大於 R-P</strong>；兩角相等時，拉索（或拉索平面）的張力就等於合力大小（p.109）。</p>
+<figure class="diagram">
+<svg viewBox="0 0 720 400" role="img" aria-label="左圖桿身對正合力；右圖桿身太直，需要前拉索，並標出 R-P 角與 P-G 角">
+<defs><marker id="gin-poles-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b75c2d"/></marker></defs>
+<text x="170" y="36" text-anchor="middle" font-size="19" fill="#253b35">理想：桿身對正合力</text>
+<path d="M10 300H235V390" fill="none" stroke="#8a9a88" stroke-width="2.5"/>
+<line x1="41" y1="300" x2="185" y2="90" stroke="#214e3b" stroke-width="11"/>
+<path d="M16 105L185 90L257 340" fill="none" stroke="#214e3b" stroke-width="2.5"/>
+<line x1="185" y1="90" x2="210" y2="300" stroke="#8a9a88" stroke-width="3"/>
+<line x1="185" y1="90" x2="111" y2="197" stroke="#b75c2d" stroke-width="4" marker-end="url(#gin-poles-arr)"/>
+<rect x="237" y="340" width="50" height="28" fill="none" stroke="#214e3b" stroke-width="2.5"/>
+<text x="262" y="360" text-anchor="middle" font-size="17" fill="#253b35">荷重</text>
+<text x="16" y="84" font-size="17" fill="#253b35">主繩</text>
+<text x="140" y="185" font-size="18" fill="#253b35">合力</text>
+<text x="147" y="280" font-size="17" fill="#253b35">前拉索</text>
+<text x="530" y="36" text-anchor="middle" font-size="19" fill="#253b35">桿子太直</text>
+<path d="M370 300H595V390" fill="none" stroke="#8a9a88" stroke-width="2.5"/>
+<line x1="485" y1="300" x2="545" y2="90" stroke="#214e3b" stroke-width="11"/>
+<path d="M376 105L545 90L617 340" fill="none" stroke="#214e3b" stroke-width="2.5"/>
+<line x1="545" y1="90" x2="570" y2="300" stroke="#8a9a88" stroke-width="3"/>
+<line x1="545" y1="90" x2="471" y2="197" stroke="#b75c2d" stroke-width="4" marker-end="url(#gin-poles-arr)"/>
+<rect x="597" y="340" width="50" height="28" fill="none" stroke="#214e3b" stroke-width="2.5"/>
+<text x="622" y="360" text-anchor="middle" font-size="17" fill="#253b35">荷重</text>
+<text x="376" y="84" font-size="17" fill="#253b35">主繩</text>
+<path d="M502.5 151.8Q512 161 524 162" fill="none" stroke="#b75c2d" stroke-width="2.5"/>
+<line x1="486" y1="144" x2="511" y2="158" stroke="#8a9a88" stroke-width="2"/>
+<text x="448" y="144" font-size="17" fill="#253b35">R-P</text>
+<path d="M513 201Q536 212 559 204" fill="none" stroke="#214e3b" stroke-width="2.5"/>
+<text x="534" y="236" text-anchor="middle" font-size="17" fill="#253b35">P-G</text>
+<text x="463" y="205" text-anchor="end" font-size="18" fill="#253b35">合力</text>
+<text x="507" y="280" font-size="17" fill="#253b35">前拉索</text>
+</svg>
+<figcaption>自繪示意：只畫出前拉索，其餘拉索省略；兩圖的荷重繩角度相同。</figcaption>
+</figure>
+<h3>避免中段被側向頂到</h3>
+<p>桿身中段若受到其他側向力，例如靠住硬物，很容易像空鋁罐那樣引發管身受壓破壞，必須避免（p.110）。</p>
+<h3>固定與拉索的做法</h3>
+<p>配置多半取決於現場有哪些固定點（anchor）。原書示範的簡單做法是用一條 50 m 繩完成：除了單桿架與固定匯集點之間那一段外，各分支通常是雙股。每一分支以雙股 8 字結起頭，繞到鉤環再折回，拉一個繩耳穿過後繞一圈加兩個半結收尾，最後把繩耳扣回鉤環，避免鬆脫（p.111）。</p>
+<p class="note">限制／注意：原書靠照片示範這個收尾，只看上面的文字不足以照做。</p>
+<h3>萬一桿子倒了</h3>
+<p>單桿架的主要用途是處理邊緣摩擦，其次才是協助過邊緣。只要可行，應另有一套保持張力的第二繩索系統，在桿子傾倒時提供保護（p.112）。</p>
+<p>如果同一個匯集點既穩住單桿架，又是雙繩系統兩條作業繩的主固定點，只用兩個固定點就不夠：其中一點鬆掉或失效，不只桿子失穩，分力板也會突然移動，讓第二條繩在邊緣上橫移。作者自己通常盡量用至少三個固定點，其中一個正對作業線方向；這樣任一點失效「應該」不會造成移動（p.112）。</p>
+<div class="quick"><strong>訓練討論</strong><ul>
+<li>架好後，怎麼用目視判斷 P-G 是否大於 R-P？</li>
+<li>拉荷重的過程中主繩角度改變時，合力會往哪裡移？</li>
+<li>匯集點少掉任一固定點，桿子和第二條繩各會怎麼動？</li>
+</ul></div>
+<p class="src"><small>原書 p.104–112（PDF 第 108–116 頁）</small></p>
+</section>
+
+<section id="load-cells" data-title="荷重計怎麼選、怎麼讀">
+<h2>荷重計（load cell）怎麼選、怎麼讀</h2>
+<p class="lead">讀數要連同量程、誤差和取樣率一起看。做墜落測試時取樣太慢，會嚴重低估峰值力。</p>
+<h3>器材本身會干擾系統</h3>
+<p>把約 5 kg 的測力計加卸扣裝進繩索系統，一定會改變實驗。若要量固定點的峰值力，這個重量很可能比回到固定點的整段繩子還重（p.113）。</p>
+<h3>量程與解析度</h3>
+<p>就像量毫米要用 30 cm 直尺而非 100 m 捲尺，量程越大通常解析度越粗。例如 20 噸（約 200 kN）的荷重計，解析度很可能是 100 kg（量程的 0.5%）；螢幕即使能顯示到 1 kg，也不能宣稱準到比 100 kg 更細（p.113）。</p>
+<p>多數荷重計超載到量程 150% 不會損壞，但應避免。作者認為繩索系統的單件器材最小斷裂強度（MBS）很少超過 50 kN，所以 5 噸（50 kN）荷重計做動態測試應該夠用，邏輯是系統要比儀器先壞（p.113–114）。</p>
+<h3>準確度與誤差</h3>
+<p>物理上，準確度（accuracy）指量測值和真值差多少，精密度（precision）指重複量測的一致性。廠商標的「準確度」似乎是指容許誤差，而且以滿量程計算、整個量測範圍都適用（p.114）。</p>
+<p class="formula">50 kN × 0.5% = ±0.25 kN（約 ±25 kg）</p>
+<p>所以同一台讀到 100 kg，應理解為 100 ± 25 kg，相當於讀數的四分之一（p.114）。</p>
+<h3>取樣率</h3>
+<p>取樣率是每秒讀幾次，單位 Hz。慢速拉力測試與近似靜態的系統，取樣率影響不大；只有東西斷掉時，斷裂瞬間會落在兩次取樣之間。要抓動態峰值就不同了：取樣至少要是事件頻率的兩倍（原書稱 Nyquist Rate），例如人耳上限約 22 kHz，音樂 CD 用約 44 kHz（p.114）。</p>
+<p>原書指出多數國際墜落防護標準把人員可承受的最大力定為 6 kN，卻沒說要持續多久才算有害。要抓到 1/100 秒的事件，最少需每秒 200 次；作者認為落下測試大概至少要 200 Hz，想得到清楚可靠的曲線宜用 500 Hz 以上（p.114）。</p>
+<h3>實測比較</h3>
+<p>條件：75 kg 鋼塊落下 1 m，接在兩端打 8 字結的 1 m 繩上。同一事件用四種取樣率呈現（p.115）。</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="同一次落下測試在四種取樣率下看到的峰值力"><table><thead><tr><th scope="col">取樣率</th><th scope="col">看到的峰值</th><th scope="col">出現時間</th></tr></thead><tbody>
+<tr><td>5 Hz</td><td>1.66 kN</td><td>約 1.6 秒</td></tr>
+<tr><td>20 Hz</td><td>6.15 kN</td><td>0.52 秒</td></tr>
+<tr><td>100 Hz</td><td>12.37 kN（圖上標示）</td><td>約 0.55 秒</td></tr>
+<tr><td>500 Hz</td><td>12.45 kN（圖上標示）</td><td>約 0.55 秒</td></tr>
+</tbody></table></div>
+<p>只看 20 Hz，會誤以為這條打結的 1 m 短連接繩能把峰值壓在約 6 kN，實際超過 12 kN（p.115）。</p>
+<figure class="diagram">
+<svg viewBox="0 0 720 350" role="img" aria-label="長條圖：5、20、100、500 赫茲看到的峰值分別為 1.66、6.15、12.37、12.45 千牛頓">
+<line x1="60" y1="290" x2="690" y2="290" stroke="#8a9a88" stroke-width="2.5"/>
+<line x1="60" y1="182" x2="690" y2="182" stroke="#8a9a88" stroke-width="2.5" stroke-dasharray="9 7"/>
+<text x="62" y="173" font-size="17" fill="#253b35">6 kN</text>
+<rect x="130" y="260" width="80" height="30" fill="#214e3b"/>
+<rect x="275" y="179" width="80" height="111" fill="#214e3b"/>
+<rect x="420" y="67" width="80" height="223" fill="#b75c2d"/>
+<rect x="565" y="66" width="80" height="224" fill="#b75c2d"/>
+<text x="170" y="250" text-anchor="middle" font-size="18" fill="#253b35">1.66 kN</text>
+<text x="315" y="160" text-anchor="middle" font-size="18" fill="#253b35">6.15 kN</text>
+<text x="460" y="54" text-anchor="middle" font-size="18" fill="#253b35">12.37 kN</text>
+<text x="605" y="54" text-anchor="middle" font-size="18" fill="#253b35">12.45 kN</text>
+<text x="170" y="322" text-anchor="middle" font-size="18" fill="#253b35">5 Hz</text>
+<text x="315" y="322" text-anchor="middle" font-size="18" fill="#253b35">20 Hz</text>
+<text x="460" y="322" text-anchor="middle" font-size="18" fill="#253b35">100 Hz</text>
+<text x="605" y="322" text-anchor="middle" font-size="18" fill="#253b35">500 Hz</text>
+</svg>
+<figcaption>自繪示意：依原書該次測試數值繪製，不代表其他繩材或配置。</figcaption>
+</figure>
+<h3>原書介紹的兩款</h3>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Delphi 100T-5 與 Rock Exotica enForcer 規格比較"><table><thead><tr><th scope="col">項目</th><th scope="col">Delphi 100T-5</th><th scope="col">Rock Exotica enForcer</th></tr></thead><tbody>
+<tr><th scope="row">重量</th><td>約 3,800 g，另加筆電</td><td>400 g，可選配 iPhone／iPad 遠端顯示</td></tr>
+<tr><th scope="row">取樣率</th><td>2,000 Hz</td><td>2 或 500 Hz 可選</td></tr>
+<tr><th scope="row">量程</th><td>50 kN</td><td>20 kN</td></tr>
+<tr><th scope="row">最小斷裂強度</th><td>300 kN</td><td>36 kN</td></tr>
+<tr><th scope="row">標示誤差</th><td>±0.25 kN（量程 ±0.5%）以內</td><td>±0.4 kN（量程 ±2%）以內</td></tr>
+<tr><th scope="row">無線距離</th><td>200 m</td><td>藍牙 10 m 以內</td></tr>
+<tr><th scope="row">價格（原書所載）</th><td>超過 5,000 澳幣，不含筆電</td><td>低於 1,000 美元</td></tr>
+</tbody></table></div>
+<p>作者認為 Delphi 適合自己的測試工作，但要自寫顯示軟體、又重又占空間，實際上只適合室內。enForcer 一體小巧，適合現場監看真實荷重；±2% 相當於約 ±40 kg，不適合量手拉等級的小張力，作者建議張力至少 1 kN 結果才可靠（p.116–117）。</p>
+<p>原書引用 enForcer 技術說明：量測上限 20 kN，超過後螢幕永久顯示「Overloaded」，仍可用於測試，但不可再用於人命安全用途。使用者應依用途自訂工作負荷限制（WLL），該說明舉的例子如下（p.117）。</p>
+<p class="formula">36 kN ÷ 6 = 6 kN（安全係數 6:1 時的 WLL）</p>
+<p class="note">限制／注意：規格與價格是原書成書時的資料，屬特定器材；使用前以手上器材的說明文件為準。</p>
+<div class="quick"><strong>訓練討論</strong><ul>
+<li>我們要量的是緩慢拉力還是衝擊峰值？取樣率該怎麼選？</li>
+<li>讀數只有 1 kN 左右時，±0.4 kN 的誤差代表什麼？</li>
+<li>荷重計裝上去後，哪些地方和原本的系統不一樣了？</li>
+</ul></div>
+<p class="src"><small>原書 p.113–117（PDF 第 117–121 頁）</small></p>
+</section>
+<section id="redundancy" data-title="冗餘：多少備援才適當">
+<h2>冗餘（redundancy）：多少備援才適當</h2>
+<p class="lead">作者認為，備援應該依風險決定，重點是擋住「合理可預見」的人為失誤與器材誤用；備援裝得越多，不一定越安全。</p>
+
+<h3>作者的目標與三種做法</h3>
+<p>作者一般希望系統沒有「單一失效點」，也沒有「單一失效人」：任何一個人做了什麼或沒做什麼，都不致釀成災難。這和常聽到的「哨音放手測試」（哨音一響所有人放手，系統仍撐得住）略有不同。他也認為，只要系統與可能的失效方式經過徹底評估，可以有例外。（p.118）</p>
+<p>做法只有三種：完全不備援、完全備援、依風險只備援部分元件。快速的配重式救援就有完全不備援的例子，繩子、抓繩器、吊帶、任何一個打錯的繩結、下放時離開制動端的手，幾乎樣樣都是單點失效，一切都必須做對。作者提醒，很多人（例如攀岩者互相確保）仍以這種方式正常使用繩索。（p.118）</p>
+
+<h3>「完全備援」常常不是真的</h3>
+<ul>
+<li>所謂完全備援，通常只指固定點到吊帶之間。「絕對可靠」的固定點只有一個，也沒有人穿兩套吊帶。（p.119）</li>
+<li>最常被忽略的單點失效是操作人員；裝置再防呆，還是有人能讓它失效。（p.119）</li>
+<li>大家不願讓整個系統只靠一個快速連結環（Maillon Rapide），是怕誤用而非怕強度不夠；但很多吊帶在只用胸前掛點懸吊時，卻只靠一個快速連結環連接胸帶與坐帶。（p.119）</li>
+<li>分力板（rigging plate）：作者沒聽說過分力板破壞的案例，它沒有活動件，除了壓在邊緣上彎折或泡到腐蝕性物質外，不太能誤用。他個人一般願意在其他部分都有備援的系統中，使用單一片、信譽良好廠牌的分力板。（p.119–120）</li>
+</ul>
+
+<h3>依風險決定要備援什麼</h3>
+<p>作者建議考慮這些可預見的事件（p.120）：</p>
+<ul>
+<li>鉤環沒關好，閘門被頂開。</li>
+<li>繩結打錯而鬆脫。</li>
+<li>繩索經過沒保護的邊緣而受損或割斷。</li>
+<li>下降器、備援器等穿繩錯誤，沒有咬住繩子。</li>
+<li>操作者壓制了裝置原本的功能。</li>
+</ul>
+<p>他刻意不把「鉤環或繩子突然斷掉怎麼辦」當理由：在正常繩索作業中他還沒聽說過。只要器材來自可靠廠商與供應鏈，失效原因就是作業不良，例如檢查不足、沒讀懂並遵守原廠說明、訓練與技能維持不足。問題在人，不在器材。（p.120）</p>
+
+<h3>加了備援反而更糟的例子</h3>
+<ul>
+<li>多一套器材會讓系統變複雜、更難檢查。繩結直接固定在完好、平滑的結構上，比「繩結、鉤環、吊環、錨栓」一串更不易出錯。（p.121）</li>
+<li>為防 36 kN 的分力板破壞，另掛一條鬆垂的 22 kN 扁帶環。作者認為：分力板真的破壞時，這條扁帶絕對撐不住。（p.121）</li>
+<li>把兩片分力板疊在一起：鉤環強度是用 12 mm 圓銷拉出來的，疊起來的兩片像是約 18 mm 的方銷。若是偏 D 形鉤環，受力點可能離長軸側（spine）內緣達 18 mm。作者因此認為系統強度反而降低（本書未附這個狀況的拉力數據）。（p.122–123）</li>
+</ul>
+
+<h3>加一個人、加一個鉤環的例子</h3>
+<p>攀岩教練與攀岩館常在確保者後方再放一位備援確保者（backup belayer）。這通不過哨音放手測試，卻能簡單有效地補救確保失誤。天然岩壁的頂繩攀登常在頂端掛兩個上鎖鉤環：雙鉤環有可能比單一鉤環弱，但防止鉤環移位、方向不對或碰到突出岩石而打開脫繩更重要。（p.123–124）</p>
+<p class="note">注意：作者強調要逐案判斷、看整體情境。甲場地可以的做法，乙場地可能完全不行，下雨或降溫都可能改變一切。備援只是管理風險的選項之一，不會把風險降到零。（p.124）</p>
+<div class="quick"><strong>訓練討論</strong><ul>
+<li>我們常用的下放系統中，哪些地方只靠一個人或一個元件？理由經過評估了嗎？</li>
+<li>有沒有哪個「備援」其實增加了檢查難度，或改變了鉤環受力方式？</li>
+</ul></div>
+<p class="src"><small>原書 p.118–124（PDF 第 122–128 頁）</small></p>
+</section>
+
+<section id="dual-main" data-title="雙主繩救援系統">
+<h2>雙主繩（dual main）救援系統</h2>
+<p class="lead">兩條繩平時都受力，任一條「消失」另一條都能完成任務。作者建議由一人同時操作兩個下放器，並一定要有備援。</p>
+
+<h3>和「主繩加備援繩」的差別</h3>
+<p>傳統做法是一條主繩做工、一條備援繩待命。雙主繩則是兩條都受力、都有能力完成任務。作者不比較兩者優劣，只討論救援下放時雙主繩怎麼做。（p.125）</p>
+
+<h3>張力平衡</h3>
+<p>兩人各控一個下放器、互相配合速度時，兩繩分擔常在 90/10 到 10/90 之間大幅擺盪。作者在另一份會員報告中，改由一人操作兩個 Petzl I'D，即使刻意想弄得不一致，張力也沒有超出 60/40 到 40/60。（p.125）本書沒有列出該測試的詳細條件。</p>
+
+<h3>後方的收繩尾人員（tailer）</h3>
+<p>一人控兩器，那個人就成了單點失效。解法是在他後方加一位備援確保者（p.126）：</p>
+<ul>
+<li>兩條繩都握，往前到主操作者那一段保持少量鬆弛。</li>
+<li>首要工作是管好制動端；萬一主操作者失控，立刻死命握住。</li>
+<li>次要工作是解開纏結，並在繩結或障礙物接近時提醒主操作者。</li>
+</ul>
+<figure class="diagram"><svg viewBox="0 0 720 300" role="img" aria-label="雙主繩下放配置：固定點連接兩個下放器，主操作者控制兩條制動端，後方收繩尾人員再握住兩條繩">
+<path d="M245 62 L230 141 M245 62 L265 181" fill="none" stroke="#8a9a88" stroke-width="3"/>
+<circle cx="245" cy="62" r="11" fill="#214e3b"/>
+<text x="245" y="36" font-size="18" fill="#253b35" text-anchor="middle">固定點</text>
+<path d="M40 141 L230 141" fill="none" stroke="#214e3b" stroke-width="4"/>
+<path d="M40 181 L265 181" fill="none" stroke="#b75c2d" stroke-width="4"/>
+<rect x="212" y="126" width="36" height="30" rx="6" fill="#ffffff" stroke="#253b35" stroke-width="3"/>
+<rect x="247" y="166" width="36" height="30" rx="6" fill="#ffffff" stroke="#253b35" stroke-width="3"/>
+<path d="M248 141 L430 141 Q510 171 590 141 L665 141" fill="none" stroke="#214e3b" stroke-width="4"/>
+<path d="M283 181 L430 181 Q510 211 590 181 L665 181" fill="none" stroke="#b75c2d" stroke-width="4"/>
+<circle cx="420" cy="161" r="34" fill="none" stroke="#253b35" stroke-width="3"/>
+<circle cx="600" cy="161" r="34" fill="none" stroke="#253b35" stroke-width="3"/>
+<text x="40" y="118" font-size="18" fill="#253b35">往負載</text>
+<text x="190" y="232" font-size="18" fill="#253b35" text-anchor="middle">兩個下放器</text>
+<text x="420" y="256" font-size="18" fill="#253b35" text-anchor="middle">主操作者</text>
+<text x="600" y="256" font-size="18" fill="#253b35" text-anchor="middle">收繩尾人員</text>
+<text x="510" y="112" font-size="18" fill="#253b35" text-anchor="middle">保持少量鬆弛</text>
+</svg><figcaption>自繪示意：一人操作兩個下放器，後方再一人握兩條制動端（依 p.126、p.131 的文字，非實際尺寸）。</figcaption></figure>
+
+<h3>器材怎麼掛</h3>
+<p>首要考量是一個人能舒服地操作兩個裝置。作者試過分力板、多加鉤環、90 度扭轉連接器後，認為最簡單的最好：兩個下放器直接掛在固定點的分力繩腳上。兩器可自行調整方向、並排貼靠而不互相妨礙；掛在自己吊帶上做雙主繩下降也適用。（p.127–128）</p>
+<p>制動端從裝置哪一側出繩，兩種都能用。作者偏好「直行」的那一側：繩子不會走螺旋路徑而扭繩，移動中的繩子也遠離塑膠手把，避免熔損。（p.128–129）</p>
+
+<h3>制動端位置：C、S、W 形</h3>
+<p>Petzl 說明書列出兩種：裝置在吊帶上時直接出繩；裝置在固定點上時多經一個鉤環導向。CMC Rescue 則強調要形成 S 形彎，操作端與負載端的夾角任何時候都不可小於 90 度。裝置水平架設、制動端不經額外鉤環時，作者的看法是（p.129–131）：</p>
+<ul>
+<li>制動端一定要在裝置後方管理；一般不要讓繩子只形成 C 形彎。</li>
+<li>若能舒服地站在裝置後方操作，且操作者清楚必須形成完整 S 形彎，可以不加鉤環。</li>
+<li>訓練時求簡單，加上鉤環。</li>
+<li>雙主繩一人操作時，每個裝置應只承受一半負載，加鉤環只是確保繩子在後方，不是為了摩擦力；一旦變成單繩承重，就很可能也需要它提供摩擦力。</li>
+<li>需要靠它增加摩擦時，也可把制動端往前握，形成 W 形彎。</li>
+</ul>
+<p class="note">限制：以上是針對書中照片所示的裝置與架法；其他下放器應回到各自的原廠說明。作者的結論是，一人操作的雙主繩張力平衡好得多，但全靠那個人做對，所以下放系統一定要有某種備援，最簡單的就是第二位人員在正後方收兩條繩尾。（p.131）</p>
+<div class="quick"><strong>訓練討論</strong><ul>
+<li>主操作者突然放手時，我們的收繩尾人員站的位置和鬆弛量，來得及握住嗎？</li>
+<li>一繩失效變成單繩時，目前的架法還有足夠摩擦力嗎？</li>
+</ul></div>
+<p class="src"><small>原書 p.125–131（PDF 第 129–135 頁）</small></p>
+</section>
+
+<section id="rope-8mm" data-title="8 mm 繩索系統與測試">
+<h2>8 mm 繩索系統與拉力測試</h2>
+<p class="lead">作者認為 Dyneema 繩芯、Technora 繩皮的 8 mm 繩值得偏遠地區垂直救援隊考慮，但整套做法要跟著改；他的測試值只代表特定繩款與架法。</p>
+
+<h3>為什麼考慮輕量化</h3>
+<p>偏遠地區的隊伍常要背裝備走數公里才能開始繩索作業。作者舉 Sterling CanyonLux 8 mm 為例：未打結最小斷裂強度（MBS）24 kN、耐磨表現很好、乾重 41 g/m，約為傳統 11 mm 尼龍繩的一半。他認為 6 mm 高科技繩的強度與耐磨餘裕，對多數隊伍太小。（p.132–133）</p>
+<p class="note">不可混淆：8 mm 尼龍輔繩是另一回事，MBS 15–16 kN、濕了會再減 10–20%、耐磨差。（p.133）</p>
+
+<h3>先決定是下放還是上拉</h3>
+<p>能同時兼顧下放控制與上拉低摩擦的裝置很少；用 I'D 之類下放器當止回裝置（PCD），常見 3:1 系統的實際機械利益（AMA）不到 2:1，只好加到 5:1 以上，器材更重更複雜。作者建議及早決定任務是下放或上拉，各架最合適的系統；中途短距離反向並不難處理。（p.133–134）</p>
+
+<h3>雙繩下放</h3>
+<p>作者使用 Conterra Scarab（鈦合金版，原廠標示可用 6–11 mm 繩），雙條 8 mm 對單人或雙人負載都很好控制，但它沒有自動鎖定。他的解法之一是在裝置後方用一個 Petzl Shunt 同時扣住兩條制動端，再安排第二人收兩條繩尾，防操作者的「驚慌抓握」反應。（p.134）</p>
+<p>器材：Scarab、Shunt、上鎖鉤環 3 個、12 cm 車縫扁帶環 2 條、小分力板。（p.135）</p>
+
+<h3>雙繩上拉</h3>
+<p>作者建議用 Petzl ProTraxion（標示效率 95% 的滑輪）做止回，前方用 Tibloc 抓繩器配 RollClip 滑輪鉤環（85%）；負載限一人且邊緣摩擦管理得好時，雙繩 3:1 多半足夠。（p.135）</p>
+<p class="formula">TMA = 1 + 0.85 + (0.85 × 0.95) = 2.66　（以拉力 1 為基準，已計入滑輪損耗）</p>
+<figure class="diagram"><svg viewBox="0 0 720 340" role="img" aria-label="3比1拖拉系統各段張力：拉繩端1、經85%滑輪後0.85、經95%滑輪後0.81、滑輪鉤環合計1.85、負載側2.66">
+<path d="M50 130 L200 130" fill="none" stroke="#214e3b" stroke-width="4"/>
+<path d="M200 130 L570 90" fill="none" stroke="#214e3b" stroke-width="4"/>
+<path d="M570 90 C625 90 625 150 570 150 L280 190 C235 196 235 245 280 250 L500 300" fill="none" stroke="#214e3b" stroke-width="4"/>
+<path d="M200 130 L268 220" fill="none" stroke="#8a9a88" stroke-width="4"/>
+<circle cx="200" cy="130" r="12" fill="#214e3b"/>
+<circle cx="278" cy="220" r="24" fill="none" stroke="#253b35" stroke-width="3"/>
+<circle cx="578" cy="120" r="24" fill="none" stroke="#253b35" stroke-width="3"/>
+<path d="M602 120 L670 120 M670 92 L670 148" fill="none" stroke="#8a9a88" stroke-width="4"/>
+<path d="M500 300 L478 284 M500 300 L473 301" fill="none" stroke="#b75c2d" stroke-width="4"/>
+<text x="50" y="112" font-size="20" fill="#b75c2d">2.66（負載側）</text>
+<text x="200" y="76" font-size="18" fill="#253b35" text-anchor="middle">Tibloc 抓繩器</text>
+<text x="390" y="90" font-size="20" fill="#b75c2d" text-anchor="middle">0.81</text>
+<text x="420" y="200" font-size="20" fill="#b75c2d" text-anchor="middle">0.85</text>
+<text x="180" y="212" font-size="20" fill="#b75c2d" text-anchor="middle">1.85</text>
+<text x="180" y="262" font-size="18" fill="#253b35" text-anchor="middle">RollClip 85%</text>
+<text x="578" y="50" font-size="18" fill="#253b35" text-anchor="middle">ProTraxion 95%</text>
+<text x="670" y="178" font-size="18" fill="#253b35" text-anchor="middle">固定點</text>
+<text x="520" y="318" font-size="20" fill="#b75c2d">拉力 1</text>
+</svg><figcaption>自繪示意：單條繩的 3:1 張力分配（數字依 p.137 圖中標示）。雙繩系統兩條各架一套。</figcaption></figure>
+<p>作者依經驗認為這個估算和實際表現相當接近。加兩個小型雙滑輪與兩個鉤環可改成 5:1。（p.136–137）</p>
+
+<h3>張力門檻（作者提供的約略值，針對所述器材）</h3>
+<div class="tablewrap" tabindex="0" role="region" aria-label="上拉系統器材的張力門檻"><table><thead><tr><th scope="col">器材</th><th scope="col">張力</th><th scope="col">發生什麼</th></tr></thead><tbody>
+<tr><td>ASAP'Sorber 20</td><td>約 3–3.5 kN</td><td>緩衝帶撕開</td></tr>
+<tr><td>Tibloc</td><td>超過 4 kN</td><td>可能剝掉繩皮</td></tr>
+<tr><td>ProTraxion</td><td>約 5 kN</td><td>齒會撕裂 8 mm Technora 繩皮</td></tr>
+</tbody></table></div>
+<p>雙繩由人力拉時兩繩張力常不均，受力那邊突然失效，鬆的一邊會受衝擊；所以作者在 ProTraxion 後方串接 ASAP'Sorber 20 保護繩子。另外必須用高效率邊緣滾輪或滑輪處理摩擦，並有邊緣人員全程看得到負載、隨時能喊停。（p.135）</p>
+<p>作者認為單人負載時每繩一人拉就綽綽有餘。關於何時會到 4 kN，原文寫「只有」負載卡住且繼續出力時，接著又寫要「增加拉繩人數或機械利益」（例如 3 人同拉或 5:1）才可能；兩句讀起來不完全一致。（p.136）</p>
+
+<h3>整套實作與作者的結論</h3>
+<p>作者在 15 m 垂直崖面先下放再上拉：「傷者」約 70 kg，「救援隊」是 11、12、13 歲三個男孩、合計 120 kg，使用高效率滾珠邊緣滾輪而非高支點。（p.137–138）他認為多數垂直救援事前就知道要上拉或下放，也多半不需要跟隨擔架人員；另展示 50 m 崖面雙繩備援系統的全套器材。邊緣護繩與減摩器材仍須另外規劃。（p.138–139）</p>
+
+<h3>拉力測試：方法</h3>
+<p>高分子纖維繩屬 Class II（韌度大於 15 g/den、斷裂總伸長小於 6%），大家擔心它打結後的表現。作者對傳統 Class I 繩的經驗法則是「打結後保留約 50% 強度」，但他引述另一組 Marlow Ropes 測試，Class II 繩遠低於 50%。（p.140）</p>
+<p>測試條件：12 個樣本，緩慢加拉力直到失效，用 5 t 荷重計、每秒取樣 5 次，記錄最大值。完全斷裂、繩皮部分撕裂、或繩芯完好但繩皮失效都算失效。繩結由同一人打好並收緊；8 字結（figure-of-eight）的受力股分「內側」與「外側」，同一樣本兩端打法相同。（p.141）</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="8 mm 繩索 12 項拉力測試結果"><table><thead><tr><th scope="col">測試編號</th><th scope="col">繩款</th><th scope="col">MBS（kN）</th><th scope="col">架法</th><th scope="col">最大值（kN）</th><th scope="col">占 MBS（%）</th></tr></thead><tbody>
+<tr><td>1</td><td>Sterling CanyonLux</td><td>24.2</td><td>雙 8 字結（外側）</td><td>19.4</td><td>80</td></tr>
+<tr><td>2</td><td>Sterling CanyonLux</td><td>24.2</td><td>雙 8 字結（內側）</td><td>17.1</td><td>71</td></tr>
+<tr><td>3</td><td>Sterling CanyonLux</td><td>24.2</td><td>雙 8 字結（內側）</td><td>17.5</td><td>72</td></tr>
+<tr><td>4</td><td>Sterling CanyonLux</td><td>24.2</td><td>雙 8 字結（外側）</td><td>16.7</td><td>69</td></tr>
+<tr><td>5</td><td>Sterling CanyonLux</td><td>24.2</td><td>雙 8 字結（外側）</td><td>16.4</td><td>68</td></tr>
+<tr><td>8</td><td>BlueWater Canyon Extreme</td><td>24.0</td><td>雙 8 字結（內側）</td><td>19.0</td><td>79</td></tr>
+<tr><td>9</td><td>BlueWater Canyon Extreme</td><td>24.0</td><td>雙 8 字結（外側）</td><td>18.9</td><td>79</td></tr>
+<tr><td>6</td><td>Sterling CanyonLux</td><td>24.2</td><td>一端 8 字結、一端 Tibloc</td><td>7.3</td><td>30</td></tr>
+<tr><td>7</td><td>Sterling CanyonLux</td><td>24.2</td><td>一端 8 字結、一端 Tibloc</td><td>7.5</td><td>31</td></tr>
+<tr><td>10</td><td>BlueWater Canyon Extreme</td><td>24.0</td><td>一端 8 字結、一端 Tibloc</td><td>6.5</td><td>27</td></tr>
+<tr><td>12</td><td>Sterling CanyonLux</td><td>24.2</td><td>Tibloc 用在 3:1</td><td>12.5</td><td>51</td></tr>
+<tr><td>11</td><td>BlueWater Canyon Extreme</td><td>24.0</td><td>Tibloc 用在 3:1</td><td>10.0</td><td>42</td></tr>
+</tbody></table></div>
+
+<h3>結果怎麼讀</h3>
+<p><strong>打結：</strong>書中寫平均 17.5 kN（約為 24 kN 的 68–80%）。但依上表七個結繩樣本自行計算，平均約 17.9 kN；只算 CanyonLux 五個約 17.4 kN。作者認為不能拿平均值直接比 3 個標準差（3-sigma）的 MBS，經統計處理後打結的 3-sigma MBS 為 14.3 kN，即 24 kN 的 59%，與 50% 經驗法則不衝突。（p.142–143）</p>
+<p><strong>Tibloc：</strong>原廠標示相容 8–11 mm 繩、4–7.6 kN；作者由說明圖推定 8 mm 對應 4 kN。單繩三次為 6.5–7.5 kN，高於預期（救援中施到 3 kN 以上很常見）。（p.143–144）</p>
+<p><strong>放進 3:1：</strong>繩子在 Tibloc 後方也受力，失效值提高到 10.0 與 12.5 kN（作者內文只寫提高到 10 kN）。（p.142、p.144）</p>
+<p class="note">適用限制：只測兩款 Technora 繩皮、Dyneema 繩芯的 8 mm 繩；結只測 8 字結，抓繩器只測 Tibloc；拉力是緩慢增加，不是衝擊；樣本很少。作者推測 Tibloc 表現較好多半是因 Technora 繩皮，這是推測，結果不可套用到尼龍輔繩或其他器材。（p.141、p.145）</p>
+<div class="quick"><strong>訓練討論</strong><ul>
+<li>我們的任務型態，有多少能在出勤時就確定是下放或上拉？</li>
+<li>上拉時誰負責看負載、喊停？張力超過 Tibloc 的 4 kN 可能在什麼情況發生？</li>
+<li>這張測試表能回答我們現用繩索與繩結的問題嗎？缺哪些條件？</li>
+</ul></div>
+<p class="src"><small>原書 p.132–145（PDF 第 136–149 頁）</small></p>
+</section>
+
+<section id="winches" data-title="動力絞盤機">
+<h2>動力絞盤機（winch）</h2>
+<p class="lead">用絞盤機前要知道它的能力與過載反應、另架獨立備援繩；若裝在多腳架的腳上，架子受的合力就是作業繩方向，落在腳的範圍外就要拉索。</p>
+
+<h3>動力來源</h3>
+<p>高塔與樹藝人員使用汽油絞盤已多年；電池進步後，繩索作業與救援人員也開始採用。（p.146）</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="絞盤機三種動力來源比較"><table><thead><tr><th scope="col">動力</th><th scope="col">優點</th><th scope="col">缺點</th></tr></thead><tbody>
+<tr><td>市電</td><td>運轉時間不限、簡單</td><td>需要電源與電線、要做電器檢測貼標、潮濕不可用</td></tr>
+<tr><td>電池</td><td>可攜</td><td>要攜帶與充電、潮濕不可用、電池不能上飛機、充電時可能不能用</td></tr>
+<tr><td>汽油</td><td>燃料易取得、潮濕可用</td><td>廢氣、機器與燃料要遠離繩子、引擎需保養</td></tr>
+</tbody></table></div>
+<p class="note">表列是作者的概括整理（p.147）；個別機型能否在潮濕環境使用，本章未逐一說明。</p>
+
+<h3>繩索作業還是吊掛作業</h3>
+<p>傳統上，以機器吊運重物屬於吊掛（rigging），有嚴格的作業方法與人員資格規定；繩索作業（roping）主要是用合成纖維編織夾心繩移動與定位人員。絞盤普及後兩者容易混淆，作者擔心許多繩索人員不知不覺用繩索技術做了其實該歸吊掛的事。（p.147）</p>
+
+<h3>能力、過載與遠端操作</h3>
+<ul>
+<li>要知道進繩端最大可承受張力，以及到頂時機器怎麼反應：過載切斷、熄停、電池過熱或離合器打滑，每台不同；現場的繞繩方式還可能把張力放大。（p.147）</li>
+<li>移動人員的絞盤應由原廠認證可作此用途，並且要有走另一條繩的備援系統。（p.147）</li>
+<li>遠端固定的絞盤，非常建議讓操作者直接看得到人或物，否則極容易纏到或勾住東西。（p.147–148）</li>
+<li>看不到的操作只適合經驗非常豐富的人，且須有保證能立即停機的完善通訊。即使繩張力看不出變化，人也可能已被看不到的障礙物弄傷。（p.148）</li>
+</ul>
+
+<h3>絞盤裝在多腳架上，合力完全改變</h3>
+<p>絞盤可以掛在操作者身上、放在固定點取代拉繩隊，或直接裝在架腳上。作者擔心的是最後一種。（p.148–149）</p>
+<p>用拉繩隊時，一般是把「過崖邊的作業繩」與「回到拉繩隊的繩」之間的角度平分，得到架子受的合力；合力落在腳所圍的範圍內就穩定。（p.149）</p>
+<p>絞盤裝在架腳上就成了架子的一部分，裝低或裝到架頭都一樣。架子的外力只剩向下的作業繩和地面對架腳的支撐力，合力就是作業繩本身。（p.149）</p>
+<figure class="diagram"><svg viewBox="0 0 720 390" role="img" aria-label="比較兩種配置的合力：拉繩隊時合力在架腳範圍內；絞盤裝在架腳上時合力沿作業繩、落在範圍外，需要拉索">
+<path d="M10 300 L250 300 L250 345 M370 300 L610 300 L610 345" fill="none" stroke="#8a9a88" stroke-width="3"/>
+<path d="M60 300 L170 80 L230 300 M420 300 L530 80 L590 300" fill="none" stroke="#253b35" stroke-width="4"/>
+<path d="M170 80 L20 135" fill="none" stroke="#214e3b" stroke-width="3"/>
+<path d="M170 80 L338 320" fill="none" stroke="#214e3b" stroke-width="3"/>
+<path d="M530 80 L698 320" fill="none" stroke="#214e3b" stroke-width="3"/>
+<path d="M170 80 L125 223 M123 205 L125 223 L139 210" fill="none" stroke="#b75c2d" stroke-width="4"/>
+<path d="M530 80 L632 226 M615 217 L632 226 L630 207" fill="none" stroke="#b75c2d" stroke-width="6"/>
+<path d="M530 80 L380 300" fill="none" stroke="#8a9a88" stroke-width="3" stroke-dasharray="9 7"/>
+<rect x="447" y="212" width="34" height="28" fill="#214e3b"/>
+<text x="180" y="30" font-size="20" fill="#253b35" text-anchor="middle">拉繩隊拉繩</text>
+<text x="540" y="30" font-size="20" fill="#253b35" text-anchor="middle">絞盤裝在架腳上</text>
+<text x="20" y="166" font-size="18" fill="#253b35">往拉繩隊</text>
+<text x="132" y="262" font-size="18" fill="#b75c2d" text-anchor="middle">合力</text>
+<text x="240" y="130" font-size="18" fill="#253b35">作業繩</text>
+<text x="594" y="138" font-size="18" fill="#b75c2d">合力＝作業繩</text>
+<text x="420" y="170" font-size="18" fill="#253b35" text-anchor="middle">拉索</text>
+<text x="514" y="232" font-size="18" fill="#253b35" text-anchor="middle">絞盤</text>
+<text x="145" y="330" font-size="18" fill="#253b35" text-anchor="middle">合力在腳內：穩定</text>
+<text x="525" y="330" font-size="18" fill="#253b35" text-anchor="middle">合力在腳外：需拉索</text>
+<text x="360" y="375" font-size="17" fill="#253b35" text-anchor="middle">側面簡圖，僅示意方向；實際要看架腳在地面所圍的範圍</text>
+</svg><figcaption>自繪示意：同一座架子、同一條作業繩，換成架上絞盤後合力方向改變。左圖假設兩段繩張力相等，故取角平分線。</figcaption></figure>
+<p class="note">作者的簡單規則：絞盤裝在架上時，合力就是作業繩；作業繩若在架腳範圍外，架子必須拉索（guy）抵抗傾倒。受限空間的三腳架架在孔洞正上方本來就符合；繩索救援的作業繩卻很少落在腳內。（p.148–149）</p>
+<div class="quick"><strong>訓練討論</strong><ul>
+<li>我們的絞盤過載時會怎樣？誰知道它的最大張力？</li>
+<li>架設多腳架前，有沒有分別檢查「拉繩隊」與「架上絞盤」兩種合力？</li>
+</ul></div>
+<p class="src"><small>原書 p.146–149（PDF 第 150–153 頁）</small></p>
+</section>
+<section id="litter" data-title="附錄 B：救援負載與擔架吊掛">
+<h2>附錄 B：三腳架為什麼會倒，先從負載與擔架下手</h2>
+<p class="lead">作者主張：負載愈輕、擔架連吊帶的高度愈低，愈有機會改用較矮、較穩的高支點。隨行人員不該是預設配備。</p>
+
+<h3>背景（p.157–158）</h3>
+<p>本附錄是作者 2015 年 ITRS 簡報。他指出三腳架等人工高支點（AHD）支撐人員時的翻倒事件似乎在增加，依非正式交流<strong>相信</strong>全球至少每六個月一次；並認為原因從來不是器材故障，而是沒有理解、預判系統受力。</p>
+
+<h3>要不要讓人跟著擔架走（p.158–159、161）</h3>
+<p>傳統理由是照護傷患、帶擔架避開障礙。作者認為醫療需求要逐案評估：吊升途中做心肺復甦或電擊去顫不實際，也許只有插管與甦醒球換氣需要直接協助。擔架全程懸空時可能不必導引，但少見；替代做法有：</p>
+<ul>
+<li>人員用另外的繩索獨立上下移動。</li>
+<li>使用導引繩（tag line）。</li>
+</ul>
+<p>拿掉隨行者：負載輕、部件受力小、拖拉省力（可能因此較快、少暴露於危險），高支點較不易失穩。合力（resultant）移動很難監控，且最可能發生在負載拉上邊緣時，所以即使途中需要隨行，過邊緣前脫離仍有好處。</p>
+<p>非生命負載更難說明為何要有人掛在擔架上。澳洲藍山常用的遺體搬運法，前提是「回收而非救援」、人員暴露降到最低：一人用兩條繩下降評估，優先用這兩條繩架簡單的拉緊軌道繩（tensioned track line）運出，之後下到崖底走出或沿繩上升。</p>
+<p class="note">注意：作者仍強調，隊伍必須懂得並練習少數需要雙人負載的狀況。</p>
+
+<h3>一條還是兩條繩過高支點（p.160）</h3>
+<p>常見做法是一條繩過 AHD，另一條掛在可調的四倍力滑輪組（set-of-fours）上，平時放低、過邊緣時升高。理由是假設「後端操繩失誤」比「高支點失效」可能：若第二條繩沒升高又操繩失誤，擔架可能壓到隨行者大腿，把人往邊緣外推回去。</p>
+<p>作者認為三腳架「失效」這麼多，此推論須重新檢討。更安全的解法是：若真的需要隨行者，<strong>過邊緣之前</strong>優先讓他脫離系統；做到這點且吊帶不過高，就完全沒理由升高第二條繩。</p>
+<p class="note">限制：原文未說明脫離的操作步驟。</p>
+
+<h3>整體高度：擔架、吊帶、接繩點（p.162–164）</h3>
+<p>作者觀察到不少隊伍慣用高 AHD，吊帶高度常超過 1 m。AHD 能壓多低，取決於「擔架＋吊帶＋接繩點」的整體高度。局限空間用 AHD 要處理直立負載，需至少 2 m 淨高（附圖標示 2.40 m）。</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="兩種擔架吊帶的整體高度比較"><table>
+<thead><tr><th scope="col">吊帶型式</th><th scope="col">整體高度</th><th scope="col">接繩方式與備註</th></tr></thead>
+<tbody>
+<tr><td>AZ Tri-Bridle（Reed Thorne 廣為教授）</td><td>通常 0.65 m</td><td>直接結繩（direct tie-in）；腳端有四倍力滑輪組，隨行者可在作業中調整擔架俯仰</td></tr>
+<tr><td>可調式扁帶吊帶</td><td>常設定為 1.55 m；最短可到 0.85 m</td><td>通常用主連接點（master point）</td></tr>
+</tbody></table></div>
+<figure class="diagram"><svg viewBox="0 0 720 360" role="img" aria-label="三種整體高度按比例比較：0.65、0.85、1.55 公尺">
+<line x1="30" y1="300" x2="690" y2="300" stroke="#8a9a88" stroke-width="2.5"/>
+<g stroke="#214e3b" stroke-width="3.5" fill="none">
+<path d="M70 280 L130 202.5 L190 280"/><path d="M300 280 L360 172.5 L420 280"/><path d="M530 280 L590 67.5 L650 280"/>
+<rect x="60" y="280" width="140" height="20"/><rect x="290" y="280" width="140" height="20"/><rect x="520" y="280" width="140" height="20"/>
+</g>
+<g fill="#b75c2d"><circle cx="130" cy="202.5" r="6"/><circle cx="360" cy="172.5" r="6"/><circle cx="590" cy="67.5" r="6"/></g>
+<g fill="#253b35" font-size="19" text-anchor="middle">
+<text x="130" y="184">0.65 m</text><text x="360" y="154">0.85 m</text><text x="590" y="49">1.55 m</text>
+<text x="130" y="328">AZ Tri（通常）</text><text x="360" y="328">扁帶（最短）</text><text x="590" y="328">扁帶（常見設定）</text>
+</g>
+</svg><figcaption>自繪示意：高度按比例，吊帶外形為簡化畫法。</figcaption></figure>
+<p>直接結繩約省 200 mm。吊帶愈短，較脆弱的擔架愈可能被「折彎」：內夾角愈大，把頭、腳端往中間拉的水平分力愈大。收得緊時先確認擔架設計承受得住。</p>
+<figure class="diagram"><svg viewBox="0 0 720 300" role="img" aria-label="高吊帶與低吊帶的比較：吊帶愈低、內夾角愈大，兩端向內的水平力愈大">
+<defs><marker id="litter-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b75c2d"/></marker></defs>
+<g stroke="#214e3b" stroke-width="3.5" fill="none">
+<path d="M90 220 L180 60 L270 220"/><path d="M180 60 L180 20"/><path d="M450 220 L540 160 L630 220"/><path d="M540 160 L540 20"/>
+</g>
+<g stroke="#8a9a88" stroke-width="4"><line x1="80" y1="220" x2="280" y2="220"/><line x1="440" y1="220" x2="640" y2="220"/></g>
+<g stroke="#b75c2d" stroke-width="4" marker-end="url(#litter-arr)">
+<line x1="90" y1="245" x2="120" y2="245"/><line x1="270" y1="245" x2="240" y2="245"/>
+<line x1="450" y1="245" x2="530" y2="245"/><line x1="630" y1="245" x2="550" y2="245"/>
+</g>
+<g fill="#253b35" font-size="18" text-anchor="middle">
+<text x="180" y="282">吊帶高：夾角小，向內力小</text><text x="540" y="282">吊帶低：夾角大，向內力大</text>
+</g>
+</svg><figcaption>自繪示意：橘色箭頭代表兩端向內的水平力，只表示大小趨勢。</figcaption></figure>
+
+<h3>直接結繩用的稱人結（p.164–165）</h3>
+<p>直接結繩時，繩結在匯集點受多方向拉扯，稱環向受力（ring loading），許多常見繩結會不穩。稱人結（bowline）最精簡，但必須在此受力下穩定。RopeLab 2015 年以全新 11 mm Sterling HTP 繩慢速拉到最大 20 kN：</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="稱人結環向受力測試結果"><table>
+<thead><tr><th scope="col">結型</th><th scope="col">環向受力時的表現</th></tr></thead>
+<tbody>
+<tr><td>單股、繩尾在圈內（inside tail）</td><td><strong>不穩定</strong>，低到 3 kN 就可能滑動</td></tr>
+<tr><td>單股、繩尾在圈外（outside tail）</td><td>看來穩定</td></tr>
+<tr><td>雙股（繩尾在內或在外）</td><td>看來穩定</td></tr>
+</tbody></table></div>
+<p class="note">限制：穩定者也只拉到約 20 kN 就停止（作者認為遠高於正常使用）。換繩種或拉速，結果可能不同。</p>
+<ul>
+<li>作者認為單股外尾稱人結很適合；即使滑動，隨行者端與傷患端收有 8 字結，不會穿出。</li>
+<li>不少隊伍用兩個交織的單股外尾結，轉換時可一次解一個，但重打可能誤打成內尾。作者個人偏好雙股稱人結。</li>
+<li>端對端受力（如繞固定點、把自己繫入攀登繩末端）仍以內尾為佳；作者認為固定繩尾可防意外環向受力時滑脫（未附測試數字）。</li>
+</ul>
+
+<h3>結論（p.166）</h3>
+<p>雙股外尾稱人結配 AZ Tri 吊帶，整體高度 650 mm，作者認為 AHD 高度因此有可能降到 1 m 以下（含 1 m）。</p>
+<div class="quick"><strong>訓練討論</strong><ul>
+<li>哪些任務不需要人掛在擔架上？替代做法要多做哪些準備？</li>
+<li>本隊的擔架整體高度是多少？擔架受得了收緊後的向內力嗎？</li>
+<li>環向受力的測試結果，適用到我們的繩索嗎？</li>
+</ul></div>
+<p class="src"><small>原書 p.157–166（PDF 第 161–170 頁）</small></p>
+</section>
+
+<section id="math" data-title="附錄 A：需要的數學工具">
+<h2>附錄 A：繩索現場需要的數學工具</h2>
+<p class="lead">看懂單位、照固定順序計算、會用直角三角形的三個比值，再加一台計算機，就能算出負重繩的下垂量與張力。</p>
+
+<h3>符號與單位（p.150）</h3>
+<div class="tablewrap" tabindex="0" role="region" aria-label="常用單位與字首"><table>
+<thead><tr><th scope="col">項目</th><th scope="col">寫法與意思</th></tr></thead>
+<tbody>
+<tr><td>字首</td><td>µ 微＝10<sup>-6</sup>；m 毫＝10<sup>-3</sup>（1 mm＝0.001 m）；k 千＝10<sup>3</sup>（1 km＝1,000 m）</td></tr>
+<tr><td>基本單位</td><td>長度 m、時間 s、質量（mass）kg</td></tr>
+<tr><td>組合單位</td><td>速度 ms<sup>-1</sup>（即 m/s）、加速度 ms<sup>-2</sup>、力 N、功 J、力矩（torque）Nm</td></tr>
+</tbody></table></div>
+<p>乘號可以省略：F＝m×a 可寫成 F＝ma。除法寫法 m＝F÷a、m＝F/a、m＝Fa<sup>-1</sup> 意思相同。3<sup>2</sup>＝9 是平方，2<sup>3</sup>＝8 是立方。</p>
+
+<h3>運算順序 BODMAS（p.151）</h3>
+<p>原書依序列出：括號（B）、次方（O）、除（D）、乘（M）、加（A）、減（S）。例如 2＋3×4 是先乘後加，答案 14，不是 20。原書的綜合例題：</p>
+<p class="formula">2×4＋6÷(1＋2)－3<sup>2</sup>＝8＋2－9＝1</p>
+
+<h3>常用函數（p.152）</h3>
+<div class="tablewrap" tabindex="0" role="region" aria-label="科學函數、反函數與例子"><table>
+<thead><tr><th scope="col">函數</th><th scope="col">反函數</th><th scope="col">例子</th></tr></thead>
+<tbody>
+<tr><td>sin x（正弦）</td><td>sin<sup>-1</sup> 或 arcsin</td><td>sin 30°＝0.5</td></tr>
+<tr><td>cos x（餘弦）</td><td>cos<sup>-1</sup> 或 arccos</td><td>cos 45°＝0.707</td></tr>
+<tr><td>tan x（正切）</td><td>tan<sup>-1</sup> 或 arctan</td><td>tan 60°＝1.732</td></tr>
+<tr><td>e<sup>x</sup>（指數函數）</td><td>ln x</td><td>e<sup>2.6</sup>＝13.464</td></tr>
+<tr><td>ln x（自然對數）</td><td>e<sup>x</sup></td><td>ln 13.464＝2.6</td></tr>
+<tr><td>x<sup>2</sup>（平方）</td><td>√x</td><td>5<sup>2</sup>＝25</td></tr>
+<tr><td>√x（平方根）</td><td>x<sup>2</sup></td><td>√36＝6</td></tr>
+</tbody></table></div>
+
+<h3>角度單位（p.155）</h3>
+<p>一圈是 360 度，也等於 2π（約 6.28）弧度（rad）：90°＝π/2、180°＝π、270°＝3π/2。原書提醒，常見試算表軟體以及本書的絞盤（capstan）摩擦公式都用弧度。圓周長 C＝2πr。角度通常從北方 0° 起順時針量；繩子繞物體 720° 就是繞兩整圈。未知角常用 α、β、γ 代表。</p>
+
+<h3>直角三角形（p.153、156）</h3>
+<p>直角正對面是斜邊；相對於角 α，另兩邊叫對邊與鄰邊。口訣 SOH-CAH-TOA：</p>
+<p class="formula">sin α＝對邊÷斜邊　cos α＝鄰邊÷斜邊　tan α＝對邊÷鄰邊</p>
+<p>任何三角形內角和為 180°，所以 α＝15° 時，β＝180°－90°－15°＝75°。</p>
+<p class="note">原書 p.156 算式中寫成「90°－14°」，14 應為 15 之誤；答案 75° 正確。</p>
+
+<h3>應用：中間掛重的高空繩（p.153–154）</h3>
+<p>條件：跨距 20 m、α＝15°、負載 100 kgf（原書以 1 kN 計）。取一半來看，鄰邊 10 m，分擔負載 0.5 kN。</p>
+<p class="formula">下垂量＝10 m×tan 15°＝10×0.268＝2.68 m</p>
+<p class="formula">斜邊＝10 m÷cos 15°＝10÷0.966＝10.35 m</p>
+<figure class="diagram"><svg viewBox="0 0 720 320" role="img" aria-label="半邊高空繩的直角三角形：鄰邊 10 公尺，角度 15 度，下垂 2.68 公尺，繩張力約 1.93 千牛頓">
+<defs><marker id="math-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b75c2d"/></marker></defs>
+<path d="M80 90 L580 90 L580 224" fill="none" stroke="#8a9a88" stroke-width="2.5"/>
+<line x1="80" y1="90" x2="580" y2="224" stroke="#214e3b" stroke-width="3.5"/>
+<path d="M180 90 A100 100 0 0 1 176.6 115.9" fill="none" stroke="#8a9a88" stroke-width="2.5"/>
+<path d="M531.7 211.1 A50 50 0 0 1 580 174" fill="none" stroke="#8a9a88" stroke-width="2.5"/>
+<path d="M560 90 L560 110 L580 110" fill="none" stroke="#8a9a88" stroke-width="2.5"/>
+<g stroke="#b75c2d" stroke-width="4" marker-end="url(#math-arr)"><line x1="580" y1="224" x2="435.1" y2="185.2"/><line x1="580" y1="224" x2="580" y2="290"/></g>
+<g fill="#253b35" font-size="18">
+<text x="330" y="70" text-anchor="middle">鄰邊＝半跨距 10 m</text>
+<text x="190" y="111">α＝15°</text><text x="530" y="170">β</text>
+<text x="595" y="150">對邊（下垂）</text><text x="595" y="176">2.68 m</text>
+<text x="240" y="189">斜邊 10.35 m</text>
+<text x="420" y="240" text-anchor="end">繩張力 T≈1.93 kN</text>
+<text x="565" y="292" text-anchor="end">半負載 0.5 kN</text>
+</g>
+</svg><figcaption>自繪示意：角度與邊長按比例，力箭頭長度不按比例。</figcaption></figure>
+<div class="tablewrap" tabindex="0" role="region" aria-label="三種繩張力算法比較"><table>
+<thead><tr><th scope="col">算法</th><th scope="col">算式</th><th scope="col">張力</th></tr></thead>
+<tbody>
+<tr><td>用邊長比例</td><td>(1 kN×10.35 m)÷(2×2.68 m)</td><td>1.93 kN</td></tr>
+<tr><td>用正弦</td><td>0.5 kN÷sin 15°＝0.5÷0.259</td><td>1.93 kN</td></tr>
+<tr><td>索具工常用近似式</td><td>T＝負載×跨距÷(4×下垂量)＝(1×20)÷(4×2.68)</td><td>1.865 kN</td></tr>
+</tbody></table></div>
+<p>三角形的幾何形狀決定了力的大小與方向，所以量得到跨距與角度，就能推算繩張力與固定點受力。</p>
+<p class="note">近似式是假設斜邊約等於半跨距；本例它算出的值比精確值小。原書指出下垂愈大，兩者長度差愈多，近似式愈不準。</p>
+<div class="quick"><strong>訓練討論</strong><ul>
+<li>拿計算機重算本例，確認是「度」模式還是「弧度」模式。</li>
+<li>什麼情況下可以用近似式，什麼情況要改用三角函數？</li>
+</ul></div>
+<p class="src"><small>原書 p.150–156（PDF 第 154–160 頁）</small></p>
+</section>
+<section id="notes" data-title="原書數字疑點與使用界線">
+<h2>原書數字疑點與使用界線</h2>
+<p class="lead">整理時重算了書中算例，發現幾處前後不一致。這裡集中列出，引用數字前請先看過。</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="原書疑點表"><table><thead><tr><th scope="col">位置</th><th scope="col">原書寫法</th><th scope="col">重算或比對結果</th></tr></thead><tbody>
+<tr><td>p.82 滑輪大小</td><td>彎曲「半徑」至少 4 倍繩徑；多數高效率滑輪的輪徑（直徑）至少 44 mm（配 11 mm 繩）</td><td>若 4 倍指半徑，直徑應是 88 mm；兩句不一致，不可單憑此判定器材</td></tr>
+<tr><td>p.88 繞 4 圈</td><td>內文說省力將近 100 倍</td><td>同頁表格為 81.31 倍</td></tr>
+<tr><td>p.97 邊緣拉力</td><td>5.44 kN／1,200 lbf</td><td>272 × 2 ＝ 544 kgf，約 5.34 kN；5.44 是用 1 kgf＝10 N 概算</td></tr>
+<tr><td>p.143 打結平均強度</td><td>平均 17.5 kN</td><td>表中 7 個打結樣本平均約 17.9 kN；只算 CanyonLux 五個約 17.4 kN</td></tr>
+<tr><td>p.144 3:1 中的 Tibloc</td><td>失效值提高到 10 kN</td><td>表中另一個樣本為 12.5 kN</td></tr>
+<tr><td>p.151 運算順序</td><td>除排在乘前、加排在減前</td><td>整理者註：乘除同級、加減同級，都是由左往右算</td></tr>
+<tr><td>p.156 角度</td><td>90° − 14° ＝ 75°</td><td>14 應為 15，答案 75° 正確</td></tr>
+</tbody></table></div>
+<h3>這些數字怎麼用</h3>
+<ul>
+<li>例題的器材強度與「打結剩一半」是計算用假設，不是某件裝備的規格。</li>
+<li>拉斷、摩擦、墜落的數據，只代表書中列出的繩款、器材與條件；多數樣本很少。</li>
+<li>標示「作者認為」的內容是個人經驗與偏好，且多以澳洲、北美情境為背景。</li>
+<li>規格、價格與標準是 2022 年成書時的資料。實際使用以原廠說明、現行標準與單位規定為準。</li>
+<li>打法、拉索收尾、下放器穿繩等動作，原書靠照片示範，請看原書並由合格教官實地指導。</li>
+</ul>
+<h3>整理方式</h3>
+<p>本頁以中文濃縮重述，沒有逐句翻譯，也沒有使用原書圖片；示意圖為自行繪製，角度與比例依圖下說明。原書版權屬 Richard Delaney，保留所有權利，完整內容、照片與練習題請看<a href="https://www.ropelab.com.au/files/physics.pdf" target="_blank" rel="noopener noreferrer">原書 PDF</a>。</p>
+<h3>同站相關教材</h3>
+<ul>
+<li><a href="../purcell-prusik/">Purcell Prusik</a>：滑動、強度與墜落測試。</li>
+<li><a href="../releasable-figure8/">可釋放式 8 字環系統</a>：滑動與峰值的判讀。</li>
+<li><a href="../flat-overhand-edk/">Flat Overhand／EDK 接繩結</a>：翻滾與斷裂。</li>
+<li><a href="../double-ladder-low-point/">雙節梯低所救助</a>：高支點、2 比 1 主繩與獨立確保的實例。</li>
+</ul>
+</section></main><footer>消防影音圖解教材庫・原書權利歸 Richard Delaney／RopeLab 所有・中文重點整理，示意圖為自行繪製</footer><a class="backtop" href="#top">頁首</a>
+<dialog id="lightbox" aria-label="圖片放大檢視"><button id="close-lightbox">關閉</button><img src="" alt=""></dialog>
+<script src="../assets/material.js"></script><script src="./assets/toc.js"></script><script src="./assets/page.js"></script></body></html>
